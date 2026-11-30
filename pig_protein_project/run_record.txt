@@ -1,0 +1,23 @@
+Python 3.9.18
+Test 1: Mutation passed
+Test 2: Invalid position passed
+Test 3: Original mismatch passed
+Test 4: Trypsin cleavage passed
+Test 5: No cleavage passed
+Test 6: Peptide mass passed
+Test 7: R615C mutation passed
+Test 8: Sequence reconstruction passed
+Test 9: R615C cleavage change passed
+All 9 tests passed successfully.
+Test 10: Invalid replacement passed
+All 10 tests passed successfully.
+Summary rows: 10
+Peptide rows: 3749
+CSV files saved successfully.
+Trypsin 3 / 10 = 30.0 %
+Chymotrypsin 3 / 10 = 30.0 %
+Glu-C 2 / 10 = 20.0 %
+Lys-C 2 / 10 = 20.0 %
+Asp-N 1 / 10 = 10.0 %
+CSV files saved successfully.
+All 4 graphs saved successfully.

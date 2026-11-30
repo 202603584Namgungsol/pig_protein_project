@@ -1,0 +1,6 @@
+enzyme,changed_count,total_count,sensitivity_percent
+Trypsin,3,10,30.0
+Chymotrypsin,3,10,30.0
+Glu-C,2,10,20.0
+Lys-C,2,10,20.0
+Asp-N,1,10,10.0

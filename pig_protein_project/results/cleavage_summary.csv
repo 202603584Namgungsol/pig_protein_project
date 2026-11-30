@@ -1,0 +1,11 @@
+enzyme,protein,peptide_count,cleavage_count,mean_length,mean_mass_da
+Trypsin,Normal,508,507,9.9114,1130.1236
+Trypsin,R615C,507,506,9.931,1132.2124
+Chymotrypsin,Normal,403,402,12.4938,1419.8801
+Chymotrypsin,R615C,403,402,12.4938,1419.7483
+Glu-C,Normal,487,486,10.3388,1178.0792
+Glu-C,R615C,487,486,10.3388,1177.9702
+Lys-C,Normal,228,227,22.0833,2495.8764
+Lys-C,R615C,228,227,22.0833,2495.6436
+Asp-N,Normal,249,248,20.2209,2286.8998
+Asp-N,R615C,249,248,20.2209,2286.6866
