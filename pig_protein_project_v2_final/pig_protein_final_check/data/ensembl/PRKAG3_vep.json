@@ -1,0 +1,2057 @@
+[
+  {
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "transcript_consequences": [
+      {
+        "codons": "gCt/gTt",
+        "biotype": "protein_coding",
+        "cds_end": 1430,
+        "variant_allele": "A",
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "sift_score": 1,
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_start": 477,
+        "strand": -1,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant",
+          "splice_region_variant"
+        ],
+        "cds_start": 1430,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 477,
+        "cdna_end": 1454,
+        "cdna_start": 1454,
+        "amino_acids": "A/V",
+        "gene_id": "ENSSSCG00000016200"
+      },
+      {
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_start": 1591,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "cdna_end": 1591,
+        "variant_allele": "A",
+        "gene_symbol": "PRKAG3",
+        "consequence_terms": [
+          "splice_region_variant",
+          "3_prime_UTR_variant"
+        ],
+        "strand": -1,
+        "impact": "LOW",
+        "biotype": "protein_coding"
+      },
+      {
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "cdna_end": 1611,
+        "cdna_start": 1611,
+        "gene_id": "ENSSSCG00000016200",
+        "variant_allele": "A",
+        "gene_symbol": "PRKAG3",
+        "biotype": "protein_coding",
+        "strand": -1,
+        "impact": "LOW",
+        "consequence_terms": [
+          "splice_region_variant",
+          "3_prime_UTR_variant"
+        ]
+      }
+    ],
+    "strand": 1,
+    "id": "rs7607811499",
+    "seq_region_name": "15",
+    "input": "rs7607811499",
+    "allele_string": "G/A",
+    "end": 120859280,
+    "start": 120859280,
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "id": "rs7607811499",
+        "end": 120859280,
+        "allele_string": "G/A",
+        "start": 120859280,
+        "variation_id": 36325929
+      }
+    ]
+  },
+  {
+    "start": 120860472,
+    "colocated_variants": [
+      {
+        "allele_string": "G/C",
+        "end": 120860472,
+        "variation_id": 36326082,
+        "start": 120860472,
+        "strand": 1,
+        "id": "rs7607861399"
+      }
+    ],
+    "input": "rs7607861399",
+    "seq_region_name": "15",
+    "allele_string": "G/C",
+    "end": 120860472,
+    "id": "rs7607861399",
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "gene_symbol": "PRKAG3",
+        "protein_end": 464,
+        "cds_start": 1391,
+        "cdna_end": 1415,
+        "amino_acids": "T/S",
+        "cdna_start": 1415,
+        "gene_id": "ENSSSCG00000016200",
+        "sift_score": 0.38,
+        "sift_prediction": "tolerated_low_confidence",
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 464,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cds_end": 1391,
+        "variant_allele": "C",
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "codons": "aCc/aGc",
+        "biotype": "protein_coding"
+      },
+      {
+        "cds_start": 1319,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 440,
+        "cdna_end": 1319,
+        "amino_acids": "T/S",
+        "cdna_start": 1319,
+        "gene_id": "ENSSSCG00000016200",
+        "sift_score": 0.38,
+        "sift_prediction": "tolerated",
+        "impact": "MODERATE",
+        "protein_start": 440,
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cds_end": 1319,
+        "variant_allele": "C",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "codons": "aCc/aGc",
+        "biotype": "protein_coding"
+      },
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 444,
+        "impact": "MODERATE",
+        "strand": -1,
+        "sift_score": 0.38,
+        "amino_acids": "T/S",
+        "cdna_start": 1339,
+        "cdna_end": 1339,
+        "gene_id": "ENSSSCG00000016200",
+        "protein_end": 444,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 1331,
+        "biotype": "protein_coding",
+        "codons": "aCc/aGc",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "cds_end": 1331,
+        "variant_allele": "C"
+      }
+    ],
+    "strand": 1
+  },
+  {
+    "id": "rs1108384751",
+    "transcript_consequences": [
+      {
+        "variant_allele": "C",
+        "cds_end": 1339,
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "codons": "Agg/Ggg",
+        "biotype": "protein_coding",
+        "gene_symbol": "PRKAG3",
+        "cds_start": 1339,
+        "protein_end": 447,
+        "gene_id": "ENSSSCG00000016200",
+        "amino_acids": "R/G",
+        "cdna_start": 1363,
+        "cdna_end": 1363,
+        "sift_score": 0.01,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "protein_start": 447,
+        "strand": -1,
+        "sift_prediction": "deleterious_low_confidence"
+      },
+      {
+        "transcript_id": "ENSSSCT00000033825",
+        "gene_symbol_source": "EntrezGene",
+        "variant_allele": "C",
+        "cds_end": 1267,
+        "biotype": "protein_coding",
+        "codons": "Agg/Ggg",
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 1267,
+        "cdna_start": 1267,
+        "amino_acids": "R/G",
+        "gene_symbol": "PRKAG3",
+        "protein_end": 423,
+        "cds_start": 1267,
+        "strand": -1,
+        "protein_start": 423,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "deleterious",
+        "sift_score": 0
+      },
+      {
+        "cdna_end": 1287,
+        "amino_acids": "R/G",
+        "cdna_start": 1287,
+        "gene_id": "ENSSSCG00000016200",
+        "protein_end": 427,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 1279,
+        "sift_prediction": "deleterious_low_confidence",
+        "strand": -1,
+        "protein_start": 427,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 0,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "cds_end": 1279,
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "codons": "Agg/Ggg"
+      }
+    ],
+    "strand": 1,
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "id": "rs1108384751",
+        "end": 120860524,
+        "allele_string": "T/C",
+        "variation_id": 36326111,
+        "start": 120860524
+      }
+    ],
+    "start": 120860524,
+    "end": 120860524,
+    "seq_region_name": "15",
+    "input": "rs1108384751",
+    "allele_string": "T/C"
+  },
+  {
+    "colocated_variants": [
+      {
+        "id": "rs1109428832",
+        "strand": 1,
+        "start": 120860526,
+        "variation_id": 36326126,
+        "end": 120860526,
+        "allele_string": "A/C"
+      }
+    ],
+    "start": 120860526,
+    "end": 120860526,
+    "allele_string": "A/C",
+    "input": "rs1109428832",
+    "seq_region_name": "15",
+    "id": "rs1109428832",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "amino_acids": "L/R",
+        "cdna_start": 1361,
+        "cdna_end": 1361,
+        "gene_id": "ENSSSCG00000016200",
+        "gene_symbol": "PRKAG3",
+        "cds_start": 1337,
+        "protein_end": 446,
+        "sift_prediction": "deleterious_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 446,
+        "impact": "MODERATE",
+        "strand": -1,
+        "sift_score": 0,
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "cds_end": 1337,
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "codons": "cTg/cGg"
+      },
+      {
+        "sift_score": 0,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 422,
+        "strand": -1,
+        "impact": "MODERATE",
+        "sift_prediction": "deleterious",
+        "cds_start": 1265,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 422,
+        "gene_id": "ENSSSCG00000016200",
+        "amino_acids": "L/R",
+        "cdna_start": 1265,
+        "cdna_end": 1265,
+        "codons": "cTg/cGg",
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "cds_end": 1265,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825"
+      },
+      {
+        "sift_score": 0,
+        "sift_prediction": "deleterious_low_confidence",
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 426,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "gene_symbol": "PRKAG3",
+        "protein_end": 426,
+        "cds_start": 1277,
+        "cdna_end": 1285,
+        "cdna_start": 1285,
+        "amino_acids": "L/R",
+        "gene_id": "ENSSSCG00000016200",
+        "codons": "cTg/cGg",
+        "biotype": "protein_coding",
+        "cds_end": 1277,
+        "variant_allele": "C",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402"
+      }
+    ],
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1"
+  },
+  {
+    "input": "rs702726948",
+    "seq_region_name": "15",
+    "allele_string": "T/A",
+    "end": 120861891,
+    "start": 120861891,
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "id": "rs702726948",
+        "end": 120861891,
+        "allele_string": "T/A",
+        "variation_id": 36326493,
+        "start": 120861891
+      }
+    ],
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "strand": -1,
+        "impact": "MODIFIER",
+        "gene_symbol": "PRKAG3",
+        "variant_allele": "A",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_id": "ENSSSCG00000016200"
+      },
+      {
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "strand": -1,
+        "impact": "MODIFIER",
+        "gene_symbol": "PRKAG3",
+        "variant_allele": "A",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "gene_id": "ENSSSCG00000016200"
+      },
+      {
+        "sift_score": 0.01,
+        "strand": -1,
+        "protein_start": 405,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "deleterious_low_confidence",
+        "gene_symbol": "PRKAG3",
+        "cds_start": 1214,
+        "protein_end": 405,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 1222,
+        "amino_acids": "D/V",
+        "cdna_start": 1222,
+        "codons": "gAt/gTt",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "cds_end": 1214,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402"
+      }
+    ],
+    "strand": 1,
+    "id": "rs702726948"
+  },
+  {
+    "end": 120861892,
+    "seq_region_name": "15",
+    "input": "rs694543318",
+    "allele_string": "C/A",
+    "colocated_variants": [
+      {
+        "end": 120861892,
+        "allele_string": "C/A",
+        "variation_id": 36326501,
+        "start": 120861892,
+        "strand": 1,
+        "id": "rs694543318"
+      }
+    ],
+    "start": 120861892,
+    "transcript_consequences": [
+      {
+        "gene_symbol": "PRKAG3",
+        "variant_allele": "A",
+        "gene_id": "ENSSSCG00000016200",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000017641",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "strand": -1,
+        "impact": "MODIFIER",
+        "biotype": "protein_coding"
+      },
+      {
+        "strand": -1,
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "gene_symbol": "PRKAG3",
+        "variant_allele": "A",
+        "gene_id": "ENSSSCG00000016200",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825"
+      },
+      {
+        "protein_end": 405,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 1213,
+        "cdna_end": 1221,
+        "amino_acids": "D/Y",
+        "cdna_start": 1221,
+        "gene_id": "ENSSSCG00000016200",
+        "sift_score": 0,
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_start": 405,
+        "impact": "MODERATE",
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cds_end": 1213,
+        "variant_allele": "A",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "codons": "Gat/Tat",
+        "biotype": "protein_coding"
+      }
+    ],
+    "strand": 1,
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "id": "rs694543318"
+  },
+  {
+    "id": "rs710396353",
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "strand": -1,
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000016200",
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "variant_allele": "A",
+        "gene_symbol": "PRKAG3"
+      },
+      {
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "gene_id": "ENSSSCG00000016200",
+        "variant_allele": "G",
+        "gene_symbol": "PRKAG3",
+        "biotype": "protein_coding",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "strand": -1,
+        "impact": "MODIFIER",
+        "gene_symbol": "PRKAG3",
+        "variant_allele": "A",
+        "transcript_id": "ENSSSCT00000033825",
+        "gene_symbol_source": "EntrezGene",
+        "gene_id": "ENSSSCG00000016200"
+      },
+      {
+        "variant_allele": "G",
+        "gene_symbol": "PRKAG3",
+        "gene_id": "ENSSSCG00000016200",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding"
+      },
+      {
+        "cdna_end": 1219,
+        "amino_acids": "C/F",
+        "cdna_start": 1219,
+        "gene_id": "ENSSSCG00000016200",
+        "gene_symbol": "PRKAG3",
+        "protein_end": 404,
+        "cds_start": 1211,
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_start": 404,
+        "impact": "MODERATE",
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 1,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "cds_end": 1211,
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "codons": "tGt/tTt"
+      },
+      {
+        "protein_end": 404,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 1211,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_start": 1219,
+        "amino_acids": "C/S",
+        "cdna_end": 1219,
+        "sift_score": 0.01,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 404,
+        "strand": -1,
+        "impact": "MODERATE",
+        "sift_prediction": "deleterious_low_confidence",
+        "variant_allele": "G",
+        "cds_end": 1211,
+        "transcript_id": "ENSSSCT00000036402",
+        "gene_symbol_source": "EntrezGene",
+        "codons": "tGt/tCt",
+        "biotype": "protein_coding"
+      }
+    ],
+    "strand": 1,
+    "start": 120861894,
+    "colocated_variants": [
+      {
+        "id": "rs710396353",
+        "strand": 1,
+        "start": 120861894,
+        "variation_id": 36326509,
+        "allele_string": "C/A/G",
+        "end": 120861894
+      }
+    ],
+    "seq_region_name": "15",
+    "input": "rs710396353",
+    "allele_string": "C/A/G",
+    "end": 120861894
+  },
+  {
+    "end": 120862330,
+    "allele_string": "C/T",
+    "seq_region_name": "15",
+    "input": "rs7607618072",
+    "colocated_variants": [
+      {
+        "id": "rs7607618072",
+        "strand": 1,
+        "start": 120862330,
+        "variation_id": 36326566,
+        "allele_string": "C/T",
+        "end": 120862330
+      }
+    ],
+    "start": 120862330,
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "protein_end": 324,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 970,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_start": 994,
+        "amino_acids": "A/T",
+        "cdna_end": 994,
+        "sift_score": 0.61,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "protein_start": 324,
+        "strand": -1,
+        "sift_prediction": "tolerated_low_confidence",
+        "variant_allele": "T",
+        "cds_end": 970,
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "codons": "Gcc/Acc",
+        "biotype": "protein_coding"
+      },
+      {
+        "variant_allele": "T",
+        "cds_end": 898,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "codons": "Gcc/Acc",
+        "biotype": "protein_coding",
+        "gene_symbol": "PRKAG3",
+        "cds_start": 898,
+        "protein_end": 300,
+        "gene_id": "ENSSSCG00000016200",
+        "amino_acids": "A/T",
+        "cdna_start": 898,
+        "cdna_end": 898,
+        "sift_score": 0.54,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 300,
+        "sift_prediction": "tolerated"
+      },
+      {
+        "gene_symbol": "PRKAG3",
+        "protein_end": 303,
+        "cds_start": 907,
+        "cdna_end": 915,
+        "cdna_start": 915,
+        "amino_acids": "A/T",
+        "gene_id": "ENSSSCG00000016200",
+        "sift_score": 0.54,
+        "sift_prediction": "tolerated",
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 303,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cds_end": 907,
+        "variant_allele": "T",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "codons": "Gcc/Acc",
+        "biotype": "protein_coding"
+      }
+    ],
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "id": "rs7607618072"
+  },
+  {
+    "colocated_variants": [
+      {
+        "allele_string": "G/C",
+        "end": 120862940,
+        "variation_id": 36326704,
+        "start": 120862940,
+        "strand": 1,
+        "id": "rs7607832991"
+      }
+    ],
+    "start": 120862940,
+    "end": 120862940,
+    "allele_string": "G/C",
+    "input": "rs7607832991",
+    "seq_region_name": "15",
+    "id": "rs7607832991",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "gene_id": "ENSSSCG00000016200",
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "PRKAG3",
+        "variant_allele": "C",
+        "impact": "MODIFIER",
+        "strand": -1,
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding"
+      },
+      {
+        "variant_allele": "C",
+        "gene_symbol": "PRKAG3",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "gene_id": "ENSSSCG00000016200",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "strand": -1,
+        "impact": "MODIFIER"
+      },
+      {
+        "codons": "Cac/Gac",
+        "biotype": "protein_coding",
+        "cds_end": 877,
+        "variant_allele": "C",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "sift_score": 0.01,
+        "sift_prediction": "deleterious",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "protein_start": 293,
+        "impact": "MODERATE",
+        "gene_symbol": "PRKAG3",
+        "protein_end": 293,
+        "cds_start": 877,
+        "cdna_start": 885,
+        "amino_acids": "H/D",
+        "cdna_end": 885,
+        "gene_id": "ENSSSCG00000016200"
+      }
+    ],
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1"
+  },
+  {
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "codons": "cGa/cAa",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "cds_end": 749,
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "sift_score": 0,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 250,
+        "strand": -1,
+        "impact": "MODERATE",
+        "sift_prediction": "deleterious_low_confidence",
+        "gene_symbol": "PRKAG3",
+        "cds_start": 749,
+        "protein_end": 250,
+        "gene_id": "ENSSSCG00000016200",
+        "amino_acids": "R/Q",
+        "cdna_start": 773,
+        "cdna_end": 773
+      },
+      {
+        "biotype": "protein_coding",
+        "codons": "cGa/cAa",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "variant_allele": "T",
+        "cds_end": 677,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 226,
+        "sift_prediction": "deleterious",
+        "sift_score": 0,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_start": 677,
+        "amino_acids": "R/Q",
+        "cdna_end": 677,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 226,
+        "cds_start": 677
+      },
+      {
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 250,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "deleterious",
+        "sift_score": 0,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 757,
+        "cdna_start": 757,
+        "amino_acids": "R/Q",
+        "cds_start": 749,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 250,
+        "biotype": "protein_coding",
+        "codons": "cGa/cAa",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "variant_allele": "T",
+        "cds_end": 749
+      }
+    ],
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "id": "rs1109104772",
+    "end": 120863533,
+    "allele_string": "C/T",
+    "input": "rs1109104772",
+    "seq_region_name": "15",
+    "colocated_variants": [
+      {
+        "allele_string": "C/T",
+        "end": 120863533,
+        "variation_id": 36326907,
+        "start": 120863533,
+        "strand": 1,
+        "id": "rs1109104772"
+      }
+    ],
+    "start": 120863533
+  },
+  {
+    "id": "rs1108399077",
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "transcript_consequences": [
+      {
+        "codons": "Gtc/Atc",
+        "biotype": "protein_coding",
+        "cds_end": 745,
+        "variant_allele": "T",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000017641",
+        "sift_score": 0.08,
+        "sift_prediction": "tolerated_low_confidence",
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 249,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "gene_symbol": "PRKAG3",
+        "protein_end": 249,
+        "cds_start": 745,
+        "cdna_end": 769,
+        "amino_acids": "V/I",
+        "cdna_start": 769,
+        "gene_id": "ENSSSCG00000016200"
+      },
+      {
+        "cdna_start": 673,
+        "amino_acids": "V/I",
+        "cdna_end": 673,
+        "gene_id": "ENSSSCG00000016200",
+        "cds_start": 673,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 225,
+        "sift_prediction": "tolerated",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 225,
+        "sift_score": 0.07,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "cds_end": 673,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "codons": "Gtc/Atc"
+      },
+      {
+        "cds_end": 745,
+        "variant_allele": "T",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "codons": "Gtc/Atc",
+        "biotype": "protein_coding",
+        "gene_symbol": "PRKAG3",
+        "cds_start": 745,
+        "protein_end": 249,
+        "amino_acids": "V/I",
+        "cdna_start": 753,
+        "cdna_end": 753,
+        "gene_id": "ENSSSCG00000016200",
+        "sift_score": 0.07,
+        "sift_prediction": "tolerated",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "protein_start": 249,
+        "impact": "MODERATE"
+      }
+    ],
+    "strand": 1,
+    "start": 120863537,
+    "colocated_variants": [
+      {
+        "allele_string": "C/T",
+        "end": 120863537,
+        "variation_id": 36326913,
+        "start": 120863537,
+        "strand": 1,
+        "id": "rs1108399077"
+      }
+    ],
+    "seq_region_name": "15",
+    "input": "rs1108399077",
+    "allele_string": "C/T",
+    "end": 120863537
+  },
+  {
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 184,
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 0.78,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_start": 575,
+        "amino_acids": "P/L",
+        "cdna_end": 575,
+        "cds_start": 551,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 184,
+        "biotype": "protein_coding",
+        "codons": "cCg/cTg",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000017641",
+        "variant_allele": "A",
+        "cds_end": 551
+      },
+      {
+        "variant_allele": "A",
+        "cds_end": 479,
+        "transcript_id": "ENSSSCT00000033825",
+        "gene_symbol_source": "EntrezGene",
+        "codons": "cCg/cTg",
+        "biotype": "protein_coding",
+        "protein_end": 160,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 479,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 479,
+        "amino_acids": "P/L",
+        "cdna_start": 479,
+        "sift_score": 0.92,
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 160,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence"
+      },
+      {
+        "sift_score": 0.9,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 184,
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "PRKAG3",
+        "cds_start": 551,
+        "protein_end": 184,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_start": 559,
+        "amino_acids": "P/L",
+        "cdna_end": 559,
+        "codons": "cCg/cTg",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "cds_end": 551,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402"
+      }
+    ],
+    "strand": 1,
+    "id": "rs431825276",
+    "input": "rs431825276",
+    "seq_region_name": "15",
+    "allele_string": "G/A",
+    "end": 120864620,
+    "start": 120864620,
+    "colocated_variants": [
+      {
+        "start": 120864620,
+        "variation_id": 36327156,
+        "allele_string": "G/A",
+        "end": 120864620,
+        "id": "rs431825276",
+        "strand": 1
+      }
+    ]
+  },
+  {
+    "start": 120864629,
+    "colocated_variants": [
+      {
+        "end": 120864629,
+        "allele_string": "T/C",
+        "variation_id": 36327161,
+        "start": 120864629,
+        "strand": 1,
+        "id": "rs431825275"
+      }
+    ],
+    "allele_string": "T/C",
+    "input": "rs431825275",
+    "seq_region_name": "15",
+    "end": 120864629,
+    "id": "rs431825275",
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "sift_score": 1,
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 181,
+        "impact": "MODERATE",
+        "strand": -1,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 542,
+        "protein_end": 181,
+        "cdna_start": 566,
+        "amino_acids": "K/R",
+        "cdna_end": 566,
+        "gene_id": "ENSSSCG00000016200",
+        "codons": "aAg/aGg",
+        "biotype": "protein_coding",
+        "cds_end": 542,
+        "variant_allele": "C",
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene"
+      },
+      {
+        "amino_acids": "K/R",
+        "cdna_start": 470,
+        "cdna_end": 470,
+        "gene_id": "ENSSSCG00000016200",
+        "cds_start": 470,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 157,
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "protein_start": 157,
+        "impact": "MODERATE",
+        "sift_score": 1,
+        "transcript_id": "ENSSSCT00000033825",
+        "gene_symbol_source": "EntrezGene",
+        "cds_end": 470,
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "codons": "aAg/aGg"
+      },
+      {
+        "cdna_end": 550,
+        "amino_acids": "K/R",
+        "cdna_start": 550,
+        "gene_id": "ENSSSCG00000016200",
+        "cds_start": 542,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 181,
+        "sift_prediction": "tolerated_low_confidence",
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 181,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 1,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "cds_end": 542,
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "codons": "aAg/aGg"
+      }
+    ]
+  },
+  {
+    "id": "rs337462352",
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "transcript_consequences": [
+      {
+        "biotype": "protein_coding",
+        "codons": "cCc/cTc",
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "cds_end": 308,
+        "variant_allele": "A",
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 103,
+        "impact": "MODERATE",
+        "strand": -1,
+        "sift_score": 0.11,
+        "cdna_start": 332,
+        "amino_acids": "P/L",
+        "cdna_end": 332,
+        "gene_id": "ENSSSCG00000016200",
+        "cds_start": 308,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 103
+      },
+      {
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 79,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 0.14,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 236,
+        "amino_acids": "P/L",
+        "cdna_start": 236,
+        "cds_start": 236,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 79,
+        "biotype": "protein_coding",
+        "codons": "cCc/cTc",
+        "transcript_id": "ENSSSCT00000033825",
+        "gene_symbol_source": "EntrezGene",
+        "variant_allele": "A",
+        "cds_end": 236
+      },
+      {
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "variant_allele": "A",
+        "cds_end": 308,
+        "biotype": "protein_coding",
+        "codons": "cCc/cTc",
+        "gene_id": "ENSSSCG00000016200",
+        "amino_acids": "P/L",
+        "cdna_start": 316,
+        "cdna_end": 316,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 308,
+        "protein_end": 103,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "protein_start": 103,
+        "strand": -1,
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 0.1
+      }
+    ],
+    "strand": 1,
+    "start": 120864863,
+    "colocated_variants": [
+      {
+        "id": "rs337462352",
+        "strand": 1,
+        "start": 120864863,
+        "variation_id": 36327174,
+        "allele_string": "G/A",
+        "end": 120864863
+      }
+    ],
+    "input": "rs337462352",
+    "seq_region_name": "15",
+    "allele_string": "G/A",
+    "end": 120864863
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "transcript_consequences": [
+      {
+        "cdna_end": 328,
+        "amino_acids": "G/S",
+        "cdna_start": 328,
+        "gene_id": "ENSSSCG00000016200",
+        "gene_symbol": "PRKAG3",
+        "protein_end": 102,
+        "cds_start": 304,
+        "sift_prediction": "deleterious_low_confidence",
+        "strand": -1,
+        "protein_start": 102,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant",
+          "splice_region_variant"
+        ],
+        "sift_score": 0.04,
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "cds_end": 304,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "codons": "Ggt/Agt"
+      },
+      {
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_start": 232,
+        "amino_acids": "G/S",
+        "cdna_end": 232,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 232,
+        "protein_end": 78,
+        "consequence_terms": [
+          "missense_variant",
+          "splice_region_variant"
+        ],
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 78,
+        "sift_prediction": "deleterious_low_confidence",
+        "sift_score": 0.04,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "variant_allele": "T",
+        "cds_end": 232,
+        "biotype": "protein_coding",
+        "codons": "Ggt/Agt"
+      },
+      {
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_start": 312,
+        "amino_acids": "G/S",
+        "cdna_end": 312,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 102,
+        "cds_start": 304,
+        "consequence_terms": [
+          "missense_variant",
+          "splice_region_variant"
+        ],
+        "protein_start": 102,
+        "strand": -1,
+        "impact": "MODERATE",
+        "sift_prediction": "deleterious_low_confidence",
+        "sift_score": 0.04,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "variant_allele": "T",
+        "cds_end": 304,
+        "biotype": "protein_coding",
+        "codons": "Ggt/Agt"
+      }
+    ],
+    "strand": 1,
+    "id": "rs45432517",
+    "input": "rs45432517",
+    "seq_region_name": "15",
+    "allele_string": "C/T",
+    "end": 120865227,
+    "start": 120865227,
+    "colocated_variants": [
+      {
+        "end": 120865227,
+        "allele_string": "C/T",
+        "start": 120865227,
+        "variation_id": 36327280,
+        "strand": 1,
+        "id": "rs45432517"
+      }
+    ]
+  },
+  {
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "protein_start": 101,
+        "impact": "MODERATE",
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 0.08,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 325,
+        "cdna_start": 325,
+        "amino_acids": "E/K",
+        "gene_symbol": "PRKAG3",
+        "cds_start": 301,
+        "protein_end": 101,
+        "biotype": "protein_coding",
+        "codons": "Gaa/Aaa",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000017641",
+        "variant_allele": "T",
+        "cds_end": 301
+      },
+      {
+        "biotype": "protein_coding",
+        "codons": "Gaa/Aaa",
+        "transcript_id": "ENSSSCT00000033825",
+        "gene_symbol_source": "EntrezGene",
+        "cds_end": 229,
+        "variant_allele": "T",
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "protein_start": 77,
+        "strand": -1,
+        "sift_score": 0.1,
+        "amino_acids": "E/K",
+        "cdna_start": 229,
+        "cdna_end": 229,
+        "gene_id": "ENSSSCG00000016200",
+        "gene_symbol": "PRKAG3",
+        "cds_start": 229,
+        "protein_end": 77
+      },
+      {
+        "transcript_id": "ENSSSCT00000036402",
+        "gene_symbol_source": "EntrezGene",
+        "variant_allele": "T",
+        "cds_end": 301,
+        "biotype": "protein_coding",
+        "codons": "Gaa/Aaa",
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 309,
+        "amino_acids": "E/K",
+        "cdna_start": 309,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 301,
+        "protein_end": 101,
+        "protein_start": 101,
+        "strand": -1,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "deleterious_low_confidence",
+        "sift_score": 0.03
+      }
+    ],
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "id": "rs788902162",
+    "end": 120865230,
+    "allele_string": "C/T",
+    "seq_region_name": "15",
+    "input": "rs788902162",
+    "colocated_variants": [
+      {
+        "id": "rs788902162",
+        "strand": 1,
+        "start": 120865230,
+        "variation_id": 36327295,
+        "end": 120865230,
+        "allele_string": "C/T"
+      }
+    ],
+    "start": 120865230
+  },
+  {
+    "seq_region_name": "15",
+    "input": "rs333081881",
+    "allele_string": "C/T",
+    "end": 120865260,
+    "start": 120865260,
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "id": "rs333081881",
+        "end": 120865260,
+        "allele_string": "C/T",
+        "start": 120865260,
+        "variation_id": 36327300
+      }
+    ],
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 91,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 0.09,
+        "cdna_end": 295,
+        "amino_acids": "V/I",
+        "cdna_start": 295,
+        "gene_id": "ENSSSCG00000016200",
+        "cds_start": 271,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 91,
+        "biotype": "protein_coding",
+        "codons": "Gta/Ata",
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "cds_end": 271,
+        "variant_allele": "T"
+      },
+      {
+        "biotype": "protein_coding",
+        "codons": "Gta/Ata",
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "variant_allele": "T",
+        "cds_end": 199,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 67,
+        "strand": -1,
+        "impact": "MODERATE",
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 0.1,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_start": 199,
+        "amino_acids": "V/I",
+        "cdna_end": 199,
+        "protein_end": 67,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 199
+      },
+      {
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 279,
+        "cdna_start": 279,
+        "amino_acids": "V/I",
+        "protein_end": 91,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 271,
+        "impact": "MODERATE",
+        "protein_start": 91,
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 0.08,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "variant_allele": "T",
+        "cds_end": 271,
+        "biotype": "protein_coding",
+        "codons": "Gta/Ata"
+      }
+    ],
+    "strand": 1,
+    "id": "rs333081881"
+  },
+  {
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "id": "rs45432518",
+        "allele_string": "T/G",
+        "end": 120865292,
+        "variation_id": 36327308,
+        "start": 120865292
+      }
+    ],
+    "start": 120865292,
+    "end": 120865292,
+    "allele_string": "T/G",
+    "seq_region_name": "15",
+    "input": "rs45432518",
+    "id": "rs45432518",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "codons": "aAc/aCc",
+        "biotype": "protein_coding",
+        "cds_end": 239,
+        "variant_allele": "G",
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene",
+        "sift_score": 0.83,
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 80,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 80,
+        "cds_start": 239,
+        "cdna_start": 263,
+        "amino_acids": "N/T",
+        "cdna_end": 263,
+        "gene_id": "ENSSSCG00000016200"
+      },
+      {
+        "sift_score": 0.76,
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "protein_start": 56,
+        "strand": -1,
+        "protein_end": 56,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 167,
+        "amino_acids": "N/T",
+        "cdna_start": 167,
+        "cdna_end": 167,
+        "gene_id": "ENSSSCG00000016200",
+        "codons": "aAc/aCc",
+        "biotype": "protein_coding",
+        "cds_end": 167,
+        "variant_allele": "G",
+        "transcript_id": "ENSSSCT00000033825",
+        "gene_symbol_source": "EntrezGene"
+      },
+      {
+        "variant_allele": "G",
+        "cds_end": 239,
+        "transcript_id": "ENSSSCT00000036402",
+        "gene_symbol_source": "EntrezGene",
+        "codons": "aAc/aCc",
+        "biotype": "protein_coding",
+        "cds_start": 239,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 80,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 247,
+        "cdna_start": 247,
+        "amino_acids": "N/T",
+        "sift_score": 0.83,
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 80,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant"
+  },
+  {
+    "transcript_consequences": [
+      {
+        "sift_score": 0.29,
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "protein_start": 47,
+        "strand": -1,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 47,
+        "cds_start": 139,
+        "amino_acids": "E/K",
+        "cdna_start": 163,
+        "cdna_end": 163,
+        "gene_id": "ENSSSCG00000016200",
+        "codons": "Gag/Aag",
+        "biotype": "protein_coding",
+        "cds_end": 139,
+        "variant_allele": "T",
+        "transcript_id": "ENSSSCT00000017641",
+        "gene_symbol_source": "EntrezGene"
+      },
+      {
+        "variant_allele": "T",
+        "cds_end": 67,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "codons": "Gag/Aag",
+        "biotype": "protein_coding",
+        "cds_start": 67,
+        "gene_symbol": "PRKAG3",
+        "protein_end": 23,
+        "gene_id": "ENSSSCG00000016200",
+        "amino_acids": "E/K",
+        "cdna_start": 67,
+        "cdna_end": 67,
+        "sift_score": 0.27,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 23,
+        "impact": "MODERATE",
+        "strand": -1,
+        "sift_prediction": "tolerated_low_confidence"
+      },
+      {
+        "codons": "Gag/Aag",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "cds_end": 139,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000036402",
+        "sift_score": 0.3,
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 47,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "PRKAG3",
+        "protein_end": 47,
+        "cds_start": 139,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 147,
+        "cdna_start": 147,
+        "amino_acids": "E/K"
+      }
+    ],
+    "strand": 1,
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "id": "rs331646434",
+    "end": 120865869,
+    "input": "rs331646434",
+    "seq_region_name": "15",
+    "allele_string": "C/T",
+    "colocated_variants": [
+      {
+        "id": "rs331646434",
+        "strand": 1,
+        "start": 120865869,
+        "variation_id": 36327442,
+        "allele_string": "C/T",
+        "end": 120865869
+      }
+    ],
+    "start": 120865869
+  },
+  {
+    "allele_string": "C/T",
+    "input": "rs320683948",
+    "seq_region_name": "15",
+    "end": 120865878,
+    "start": 120865878,
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "id": "rs320683948",
+        "end": 120865878,
+        "allele_string": "C/T",
+        "variation_id": 36327446,
+        "start": 120865878
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "protein_end": 44,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 130,
+        "gene_id": "ENSSSCG00000016200",
+        "cdna_end": 154,
+        "cdna_start": 154,
+        "amino_acids": "G/R",
+        "sift_score": 0.02,
+        "protein_start": 44,
+        "impact": "MODERATE",
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "deleterious_low_confidence",
+        "variant_allele": "T",
+        "cds_end": 130,
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000017641",
+        "codons": "Ggg/Agg",
+        "biotype": "protein_coding"
+      },
+      {
+        "gene_symbol_source": "EntrezGene",
+        "transcript_id": "ENSSSCT00000033825",
+        "cds_end": 58,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "codons": "Ggg/Agg",
+        "cdna_end": 58,
+        "amino_acids": "G/R",
+        "cdna_start": 58,
+        "gene_id": "ENSSSCG00000016200",
+        "protein_end": 20,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 58,
+        "sift_prediction": "deleterious_low_confidence",
+        "strand": -1,
+        "protein_start": 20,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 0.02
+      },
+      {
+        "codons": "Ggg/Agg",
+        "biotype": "protein_coding",
+        "cds_end": 130,
+        "variant_allele": "T",
+        "transcript_id": "ENSSSCT00000036402",
+        "gene_symbol_source": "EntrezGene",
+        "sift_score": 0.01,
+        "sift_prediction": "deleterious_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 44,
+        "gene_symbol": "PRKAG3",
+        "cds_start": 130,
+        "protein_end": 44,
+        "cdna_start": 138,
+        "amino_acids": "G/R",
+        "cdna_end": 138,
+        "gene_id": "ENSSSCG00000016200"
+      }
+    ],
+    "id": "rs320683948"
+  },
+  {
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "gene_id": "ENSSSCG00000016200",
+        "sift_score": 0.1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "protein_start": 26,
+        "cds_start": 76,
+        "cdna_end": 100,
+        "variant_allele": "C",
+        "cds_end": 76,
+        "cdna_start": 100,
+        "codons": "Agg/Ggg",
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "PRKAG3",
+        "protein_end": 26,
+        "sift_prediction": "tolerated_low_confidence",
+        "amino_acids": "R/G",
+        "impact": "MODERATE",
+        "transcript_id": "ENSSSCT00000017641",
+        "biotype": "protein_coding"
+      },
+      {
+        "strand": -1,
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "PRKAG3",
+        "gene_id": "ENSSSCG00000016200",
+        "variant_allele": "C",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "transcript_id": "ENSSSCT00000033825",
+        "biotype": "protein_coding"
+      },
+      {
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "gene_id": "ENSSSCG00000016200",
+        "sift_score": 0.11,
+        "cdna_end": 84,
+        "cds_start": 76,
+        "protein_start": 26,
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "PRKAG3",
+        "cdna_start": 84,
+        "codons": "Agg/Ggg",
+        "cds_end": 76,
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "amino_acids": "R/G",
+        "impact": "MODERATE",
+        "transcript_id": "ENSSSCT00000036402",
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_end": 26
+      }
+    ],
+    "id": "rs7499459561",
+    "end": 120866233,
+    "allele_string": "T/C",
+    "start": 120866233,
+    "most_severe_consequence": "missense_variant",
+    "seq_region_name": "15",
+    "assembly_name": "Sscrofa11.1",
+    "colocated_variants": [
+      {
+        "variation_id": 36327537,
+        "start": 120866233,
+        "end": 120866233,
+        "allele_string": "T/C",
+        "strand": 1,
+        "id": "rs7499459561"
+      }
+    ],
+    "input": "rs7499459561"
+  },
+  {
+    "seq_region_name": "15",
+    "assembly_name": "Sscrofa11.1",
+    "colocated_variants": [
+      {
+        "variation_id": 36327544,
+        "start": 120866239,
+        "strand": 1,
+        "id": "rs787256196",
+        "end": 120866239,
+        "allele_string": "G/T"
+      }
+    ],
+    "input": "rs787256196",
+    "transcript_consequences": [
+      {
+        "protein_start": 24,
+        "cds_start": 70,
+        "cdna_end": 94,
+        "sift_score": 0.36,
+        "gene_id": "ENSSSCG00000016200",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_end": 24,
+        "impact": "MODERATE",
+        "amino_acids": "Q/K",
+        "transcript_id": "ENSSSCT00000017641",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "cds_end": 70,
+        "cdna_start": 94,
+        "codons": "Cag/Aag",
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "PRKAG3"
+      },
+      {
+        "strand": -1,
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "PRKAG3",
+        "variant_allele": "T",
+        "gene_id": "ENSSSCG00000016200",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "transcript_id": "ENSSSCT00000033825",
+        "biotype": "protein_coding"
+      },
+      {
+        "variant_allele": "T",
+        "cds_end": 70,
+        "cdna_start": 78,
+        "codons": "Cag/Aag",
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "PRKAG3",
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_end": 24,
+        "impact": "MODERATE",
+        "amino_acids": "Q/K",
+        "transcript_id": "ENSSSCT00000036402",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000016200",
+        "sift_score": 0.43,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "protein_start": 24,
+        "cds_start": 70,
+        "cdna_end": 78
+      }
+    ],
+    "strand": 1,
+    "id": "rs787256196",
+    "end": 120866239,
+    "allele_string": "G/T",
+    "start": 120866239,
+    "most_severe_consequence": "missense_variant"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "15",
+    "input": "rs701510422",
+    "colocated_variants": [
+      {
+        "start": 120866277,
+        "end": 120866277,
+        "allele_string": "C/A",
+        "strand": 1,
+        "id": "rs701510422",
+        "variation_id": 36327549
+      }
+    ],
+    "allele_string": "C/A",
+    "end": 120866277,
+    "id": "rs701510422",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "strand": -1,
+        "gene_id": "ENSSSCG00000016200",
+        "sift_score": 0,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 56,
+        "protein_start": 11,
+        "cds_start": 32,
+        "codons": "cGc/cTc",
+        "cdna_start": 56,
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "PRKAG3",
+        "variant_allele": "A",
+        "cds_end": 32,
+        "amino_acids": "R/L",
+        "impact": "MODERATE",
+        "transcript_id": "ENSSSCT00000017641",
+        "biotype": "protein_coding",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 11
+      },
+      {
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "gene_id": "ENSSSCG00000016200",
+        "sift_score": 0.06,
+        "cdna_end": 32,
+        "cds_start": 32,
+        "protein_start": 11,
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "PRKAG3",
+        "codons": "cGc/cTc",
+        "cdna_start": 32,
+        "cds_end": 32,
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "amino_acids": "R/L",
+        "impact": "MODERATE",
+        "transcript_id": "ENSSSCT00000033825",
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_end": 11
+      },
+      {
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 11,
+        "transcript_id": "ENSSSCT00000036402",
+        "amino_acids": "R/L",
+        "impact": "MODERATE",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "cds_end": 32,
+        "cdna_start": 40,
+        "codons": "cGc/cTc",
+        "gene_symbol": "PRKAG3",
+        "gene_symbol_source": "EntrezGene",
+        "protein_start": 11,
+        "cds_start": 32,
+        "cdna_end": 40,
+        "sift_score": 0,
+        "gene_id": "ENSSSCG00000016200",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1
+      }
+    ],
+    "most_severe_consequence": "missense_variant",
+    "start": 120866277
+  }
+]

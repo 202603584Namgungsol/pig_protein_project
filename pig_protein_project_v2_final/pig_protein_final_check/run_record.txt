@@ -1,0 +1,104 @@
+Python 3.9.18
+Gene: RYR1
+Validated variants: 69
+Rejected: 0
+Duplicates: 0
+--------------------
+Gene: PRKAG3
+Validated variants: 19
+Rejected: 0
+Duplicates: 0
+--------------------
+Gene: MSTN
+Validated variants: 6
+Rejected: 0
+Duplicates: 0
+--------------------
+Gene: CAPN1
+Validated variants: 20
+Rejected: 0
+Duplicates: 0
+--------------------
+Total validated variants: 114
+CSV saved successfully.
+Test 1: Mutation passed
+Test 2: Invalid position passed
+Test 3: Original mismatch passed
+Test 4: Trypsin cleavage passed
+Test 5: No cleavage passed
+Test 6: Peptide mass passed
+Test 7: R615C mutation passed
+Test 8: Sequence reconstruction passed
+Test 9: R615C cleavage change passed
+All 9 tests passed successfully.
+Test 10: Invalid replacement passed
+All 10 tests passed successfully.
+Analyzing: RYR1
+Trypsin completed: 69
+Chymotrypsin completed: 69
+Glu-C completed: 69
+Lys-C completed: 69
+Asp-N completed: 69
+Analyzing: PRKAG3
+Trypsin completed: 19
+Chymotrypsin completed: 19
+Glu-C completed: 19
+Lys-C completed: 19
+Asp-N completed: 19
+Analyzing: MSTN
+Trypsin completed: 6
+Chymotrypsin completed: 6
+Glu-C completed: 6
+Lys-C completed: 6
+Asp-N completed: 6
+Analyzing: CAPN1
+Trypsin completed: 20
+Chymotrypsin completed: 20
+Glu-C completed: 20
+Lys-C completed: 20
+Asp-N completed: 20
+--------------------
+Total proteins: 4
+Total variants: 114
+Total enzymes: 5
+Total analysis rows: 570
+All consistency checks passed.
+Analysis completed successfully.
+ALL Trypsin 27/114 = 23.68 % | Lost: 12 | Gained: 15
+RYR1 Trypsin 16/69 = 23.19 % | Lost: 7 | Gained: 9
+ALL Chymotrypsin 8/114 = 7.02 % | Lost: 3 | Gained: 5
+RYR1 Chymotrypsin 7/69 = 10.14 % | Lost: 2 | Gained: 5
+ALL Glu-C 15/114 = 13.16 % | Lost: 11 | Gained: 4
+RYR1 Glu-C 9/69 = 13.04 % | Lost: 8 | Gained: 1
+ALL Lys-C 12/114 = 10.53 % | Lost: 3 | Gained: 9
+RYR1 Lys-C 5/69 = 7.25 % | Lost: 0 | Gained: 5
+ALL Asp-N 16/114 = 14.04 % | Lost: 6 | Gained: 10
+RYR1 Asp-N 12/69 = 17.39 % | Lost: 4 | Gained: 8
+PRKAG3 Trypsin 8/19 = 42.11 % | Lost: 3 | Gained: 5
+PRKAG3 Chymotrypsin 0/19 = 0.0 % | Lost: 0 | Gained: 0
+PRKAG3 Glu-C 2/19 = 10.53 % | Lost: 2 | Gained: 0
+PRKAG3 Lys-C 4/19 = 21.05 % | Lost: 1 | Gained: 3
+PRKAG3 Asp-N 0/19 = 0.0 % | Lost: 0 | Gained: 0
+MSTN Trypsin 1/6 = 16.67 % | Lost: 1 | Gained: 0
+MSTN Chymotrypsin 1/6 = 16.67 % | Lost: 1 | Gained: 0
+MSTN Glu-C 1/6 = 16.67 % | Lost: 0 | Gained: 1
+MSTN Lys-C 1/6 = 16.67 % | Lost: 1 | Gained: 0
+MSTN Asp-N 1/6 = 16.67 % | Lost: 1 | Gained: 0
+CAPN1 Trypsin 2/20 = 10.0 % | Lost: 1 | Gained: 1
+CAPN1 Chymotrypsin 0/20 = 0.0 % | Lost: 0 | Gained: 0
+CAPN1 Glu-C 3/20 = 15.0 % | Lost: 1 | Gained: 2
+CAPN1 Lys-C 2/20 = 10.0 % | Lost: 1 | Gained: 1
+CAPN1 Asp-N 3/20 = 15.0 % | Lost: 1 | Gained: 2
+Summary saved successfully.
+Test 1: Data counts passed
+Test 2: Protein counts passed
+Test 3: Analysis coverage passed
+Test 4: Cleavage consistency passed
+Test 5: Local peptide consistency passed
+Test 6: Summary calculation passed
+All 6 extended tests passed successfully.
+Saved: extended_change_rate.png
+Saved: extended_heatmap.png
+Saved: extended_lost_gained.png
+Saved: extended_local_length.png
+All 4 extended graphs saved successfully.

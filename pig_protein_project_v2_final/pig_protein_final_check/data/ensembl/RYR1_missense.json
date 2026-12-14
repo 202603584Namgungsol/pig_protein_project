@@ -1,0 +1,1330 @@
+[
+  {
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "end": 47344592,
+    "start": 47344592,
+    "id": "rs7603714572",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "alleles": [
+      "T",
+      "G"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6"
+  },
+  {
+    "end": 47344633,
+    "start": 47344633,
+    "id": "rs318950061",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "G",
+      "C"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "start": 47344762,
+    "end": 47344762,
+    "id": "rs196959659",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "A"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "alleles": [
+      "C",
+      "A"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47347805,
+    "end": 47347805,
+    "id": "rs712399156",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation"
+  },
+  {
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "id": "rs712570855",
+    "start": 47347873,
+    "end": 47347873,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "G",
+      "A"
+    ]
+  },
+  {
+    "end": 47347919,
+    "start": 47347919,
+    "id": "rs1112744093",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "alleles": [
+      "C",
+      "G"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "id": "rs7603662603",
+    "start": 47347928,
+    "end": 47347928,
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "alleles": [
+      "G",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "source": "EVA",
+    "consequence_type": "missense_variant"
+  },
+  {
+    "alleles": [
+      "T",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs7603755000",
+    "end": 47350629,
+    "start": 47350629,
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": []
+  },
+  {
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "end": 47353031,
+    "start": 47353031,
+    "id": "rs706932836",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation"
+  },
+  {
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47353086,
+    "end": 47353086,
+    "id": "rs7603600847",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation"
+  },
+  {
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "end": 47353088,
+    "start": 47353088,
+    "id": "rs7603682008",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "alleles": [
+      "C",
+      "G"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "A",
+      "G"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47356601,
+    "end": 47356601,
+    "id": "rs698996208",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "start": 47357966,
+    "end": 47357966,
+    "id": "rs344435545",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "alleles": [
+      "T",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "start": 47358008,
+    "end": 47358008,
+    "id": "rs706913914"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47358584,
+    "end": 47358584,
+    "id": "rs7603536341",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "C"
+    ],
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "id": "rs7603654010",
+    "start": 47358698,
+    "end": 47358698
+  },
+  {
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "C"
+    ],
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "end": 47358713,
+    "start": 47358713,
+    "id": "rs7603721689"
+  },
+  {
+    "end": 47361038,
+    "start": 47361038,
+    "id": "rs7603536348",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs7603609805",
+    "start": 47364788,
+    "end": 47364788,
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": []
+  },
+  {
+    "alleles": [
+      "C",
+      "G"
+    ],
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47365678,
+    "end": 47365678,
+    "id": "rs7603727807",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47366697,
+    "end": 47366697,
+    "id": "rs329278282",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "end": 47368477,
+    "start": 47368477,
+    "id": "rs708584880",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "end": 47368496,
+    "start": 47368496,
+    "id": "rs695941977",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "id": "rs328186420",
+    "start": 47372942,
+    "end": 47372942,
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "source": "EVA",
+    "consequence_type": "missense_variant"
+  },
+  {
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "id": "rs706980631",
+    "start": 47373976,
+    "end": 47373976,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "T"
+    ]
+  },
+  {
+    "alleles": [
+      "G",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "end": 47374001,
+    "start": 47374001,
+    "id": "rs7603728306",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation"
+  },
+  {
+    "end": 47374920,
+    "start": 47374920,
+    "id": "rs7603537294",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "alleles": [
+      "T",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "A",
+      "G"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47374959,
+    "end": 47374959,
+    "id": "rs7603654725",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "id": "rs7603537289",
+    "end": 47374971,
+    "start": 47374971,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "G"
+    ]
+  },
+  {
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "A",
+      "G"
+    ],
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs712581282",
+    "end": 47379382,
+    "start": 47379382,
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1
+  },
+  {
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "id": "rs7603683295",
+    "start": 47380778,
+    "end": 47380778,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ]
+  },
+  {
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "id": "rs790009660",
+    "end": 47381170,
+    "start": 47381170,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "C",
+      "A"
+    ]
+  },
+  {
+    "alleles": [
+      "C",
+      "A"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "end": 47381236,
+    "start": 47381236,
+    "id": "rs692246418",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation"
+  },
+  {
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "id": "rs700493603",
+    "end": 47381270,
+    "start": 47381270,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6"
+  },
+  {
+    "id": "rs7603665480",
+    "start": 47382978,
+    "end": 47382978,
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "alleles": [
+      "G",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "source": "EVA",
+    "consequence_type": "missense_variant"
+  },
+  {
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "start": 47382979,
+    "end": 47382979,
+    "id": "rs786430831"
+  },
+  {
+    "start": 47383078,
+    "end": 47383078,
+    "id": "rs7603655448",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "alleles": [
+      "A",
+      "G"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "A",
+      "C"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47383904,
+    "end": 47383904,
+    "id": "rs7603683283",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "alleles": [
+      "C",
+      "G"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs7603655431",
+    "end": 47383923,
+    "start": 47383923,
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": []
+  },
+  {
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "alleles": [
+      "C",
+      "G"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "start": 47386782,
+    "end": 47386782,
+    "id": "rs338388669"
+  },
+  {
+    "id": "rs7603683745",
+    "end": 47386790,
+    "start": 47386790,
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "alleles": [
+      "G",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "source": "EVA",
+    "consequence_type": "missense_variant"
+  },
+  {
+    "alleles": [
+      "A",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47392885,
+    "end": 47392885,
+    "id": "rs7603718853",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation"
+  },
+  {
+    "start": 47394032,
+    "end": 47394032,
+    "id": "rs692283133",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "end": 47394900,
+    "start": 47394900,
+    "id": "rs196953058",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "alleles": [
+      "T",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "start": 47395181,
+    "end": 47395181,
+    "id": "rs786606455",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "end": 47396303,
+    "start": 47396303,
+    "id": "rs7603666798",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "start": 47402087,
+    "end": 47402087,
+    "id": "rs693025103",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "id": "rs698191646",
+    "start": 47402264,
+    "end": 47402264,
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "source": "EVA",
+    "consequence_type": "missense_variant"
+  },
+  {
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "start": 47402291,
+    "end": 47402291,
+    "id": "rs703410785"
+  },
+  {
+    "end": 47402295,
+    "start": 47402295,
+    "id": "rs320786082",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "id": "rs7603651235",
+    "end": 47405680,
+    "start": 47405680
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "A"
+    ],
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs7603759891",
+    "end": 47405685,
+    "start": 47405685,
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs696160510",
+    "end": 47406880,
+    "start": 47406880,
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1
+  },
+  {
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47406902,
+    "end": 47406902,
+    "id": "rs700426349",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "end": 47407903,
+    "start": 47407903,
+    "id": "rs713184448",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "id": "rs705557947",
+    "start": 47409818,
+    "end": 47409818,
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "G"
+    ],
+    "source": "EVA",
+    "consequence_type": "missense_variant"
+  },
+  {
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "id": "rs196954033",
+    "start": 47411956,
+    "end": 47411956
+  },
+  {
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "A",
+      "C"
+    ],
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "start": 47412759,
+    "end": 47412759,
+    "id": "rs7603731811"
+  },
+  {
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "id": "rs7603686121",
+    "end": 47413072,
+    "start": 47413072,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "G"
+    ]
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47416220,
+    "end": 47416220,
+    "id": "rs692195779",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "A"
+    ],
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs700556524",
+    "start": 47416222,
+    "end": 47416222,
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs708657231",
+    "start": 47416281,
+    "end": 47416281,
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1
+  },
+  {
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47417927,
+    "end": 47417927,
+    "id": "rs708588092",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation"
+  },
+  {
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "end": 47419211,
+    "start": 47419211,
+    "id": "rs702874064"
+  },
+  {
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "id": "rs7603760922",
+    "end": 47424424,
+    "start": 47424424
+  },
+  {
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "alleles": [
+      "C",
+      "G"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "id": "rs7603670304",
+    "end": 47442662,
+    "start": 47442662
+  },
+  {
+    "end": 47442721,
+    "start": 47442721,
+    "id": "rs323041392",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs1110745268",
+    "end": 47442824,
+    "start": 47442824,
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1
+  },
+  {
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs7603762776",
+    "end": 47442833,
+    "start": 47442833,
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": []
+  },
+  {
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "id": "rs7603616574",
+    "start": 47446321,
+    "end": 47446321,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "alleles": [
+      "G",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6"
+  },
+  {
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs693346508",
+    "start": 47446369,
+    "end": 47446369,
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": []
+  },
+  {
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "alleles": [
+      "T",
+      "A"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "start": 47446690,
+    "end": 47446690,
+    "id": "rs792165924"
+  },
+  {
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "end": 47448096,
+    "start": 47448096,
+    "id": "rs692172390"
+  },
+  {
+    "id": "rs322129027",
+    "end": 47448400,
+    "start": 47448400,
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "alleles": [
+      "C",
+      "A"
+    ],
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "source": "EVA",
+    "consequence_type": "missense_variant"
+  },
+  {
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47448561,
+    "end": 47448561,
+    "id": "rs341722002",
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation"
+  },
+  {
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "id": "rs705750543",
+    "start": 47449474,
+    "end": 47449474,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "G",
+      "A"
+    ]
+  },
+  {
+    "id": "rs7603657990",
+    "start": 47449759,
+    "end": 47449759,
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "source": "EVA",
+    "consequence_type": "missense_variant"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "start": 47449760,
+    "end": 47449760,
+    "id": "rs793195464",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "seq_region_name": "6",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "end": 47449883,
+    "start": 47449883,
+    "id": "rs7603658030",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation"
+  },
+  {
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "end": 47449925,
+    "start": 47449925,
+    "id": "rs325300329"
+  },
+  {
+    "end": 47449992,
+    "start": 47449992,
+    "id": "rs319742029",
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "consequence_type": "missense_variant",
+    "source": "EVA"
+  },
+  {
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1,
+    "id": "rs81215585",
+    "start": 47454727,
+    "end": 47454727,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "T",
+      "G"
+    ]
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "6",
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "id": "rs692592092",
+    "end": 47458284,
+    "start": 47458284,
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "strand": 1
+  }
+]

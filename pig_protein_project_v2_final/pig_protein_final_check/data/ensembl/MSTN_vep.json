@@ -1,0 +1,764 @@
+[
+  {
+    "input": "rs692048318",
+    "allele_string": "A/G",
+    "end": 94623732,
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "amino_acids": "Y/H",
+        "protein_end": 308,
+        "biotype": "protein_coding",
+        "cds_end": 922,
+        "codons": "Tac/Cac",
+        "impact": "MODERATE",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000017472",
+        "sift_prediction": "deleterious",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "variant_allele": "G",
+        "cdna_start": 1027,
+        "protein_start": 308,
+        "cdna_end": 1027,
+        "gene_symbol": "MSTN",
+        "gene_symbol_source": "EntrezGene",
+        "sift_score": 0,
+        "gene_id": "ENSSSCG00000016047",
+        "cds_start": 922
+      },
+      {
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "gene_symbol_source": "HGNC",
+        "gene_id": "ENSSSCG00000033941",
+        "transcript_id": "ENSSSCT00000043974",
+        "strand": 1,
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "G",
+        "biotype": "protein_coding"
+      },
+      {
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "transcript_id": "ENSSSCT00000076988",
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1,
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER"
+      },
+      {
+        "gene_id": "ENSSSCG00000033941",
+        "transcript_id": "ENSSSCT00000078171",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "variant_allele": "G"
+      },
+      {
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "transcript_id": "ENSSSCT00000082847",
+        "strand": 1,
+        "gene_id": "ENSSSCG00000033941",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "impact": "MODIFIER"
+      },
+      {
+        "gene_id": "ENSSSCG00000041649",
+        "transcript_id": "ENSSSCT00000085579",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "G",
+        "biotype": "protein_coding"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "impact": "MODIFIER",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC",
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000086417",
+        "gene_id": "ENSSSCG00000033941"
+      }
+    ],
+    "strand": 1,
+    "most_severe_consequence": "missense_variant",
+    "seq_region_name": "15",
+    "start": 94623732,
+    "colocated_variants": [
+      {
+        "variation_id": 29862279,
+        "strand": 1,
+        "end": 94623732,
+        "allele_string": "A/G",
+        "id": "rs692048318",
+        "start": 94623732
+      }
+    ],
+    "id": "rs692048318"
+  },
+  {
+    "allele_string": "G/T",
+    "end": 94623794,
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 287,
+        "cdna_start": 965,
+        "variant_allele": "T",
+        "cdna_end": 965,
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "MSTN",
+        "gene_id": "ENSSSCG00000016047",
+        "sift_score": 0.01,
+        "cds_start": 860,
+        "protein_end": 287,
+        "amino_acids": "T/N",
+        "biotype": "protein_coding",
+        "codons": "aCt/aAt",
+        "cds_end": 860,
+        "impact": "MODERATE",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000017472",
+        "sift_prediction": "deleterious"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "impact": "MODIFIER",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000043974",
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1
+      },
+      {
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000076988",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "impact": "MODIFIER"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000078171",
+        "gene_id": "ENSSSCG00000033941",
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000082847",
+        "gene_id": "ENSSSCG00000033941",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "variant_allele": "T"
+      },
+      {
+        "gene_id": "ENSSSCG00000041649",
+        "transcript_id": "ENSSSCT00000085579",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "T",
+        "biotype": "protein_coding"
+      },
+      {
+        "impact": "MODIFIER",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC",
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000086417",
+        "gene_id": "ENSSSCG00000033941",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "T",
+        "biotype": "protein_coding"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "input": "rs701897317",
+    "start": 94623794,
+    "colocated_variants": [
+      {
+        "id": "rs701897317",
+        "start": 94623794,
+        "variation_id": 29862304,
+        "strand": 1,
+        "end": 94623794,
+        "allele_string": "G/T"
+      }
+    ],
+    "id": "rs701897317",
+    "most_severe_consequence": "missense_variant",
+    "seq_region_name": "15"
+  },
+  {
+    "end": 94626142,
+    "allele_string": "T/C",
+    "transcript_consequences": [
+      {
+        "biotype": "protein_coding",
+        "amino_acids": "K/E",
+        "protein_end": 164,
+        "sift_prediction": "tolerated",
+        "transcript_id": "ENSSSCT00000017472",
+        "strand": -1,
+        "impact": "MODERATE",
+        "cds_end": 490,
+        "codons": "Aag/Gag",
+        "variant_allele": "C",
+        "cdna_start": 595,
+        "protein_start": 164,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cds_start": 490,
+        "sift_score": 0.6,
+        "gene_id": "ENSSSCG00000016047",
+        "gene_symbol": "MSTN",
+        "gene_symbol_source": "EntrezGene",
+        "cdna_end": 595
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "strand": 1,
+        "gene_id": "ENSSSCG00000033941",
+        "transcript_id": "ENSSSCT00000043974",
+        "impact": "MODIFIER",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000076988",
+        "strand": 1,
+        "gene_id": "ENSSSCG00000033941",
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "impact": "MODIFIER",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC",
+        "gene_id": "ENSSSCG00000033941",
+        "transcript_id": "ENSSSCT00000078171",
+        "strand": 1,
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "C",
+        "biotype": "protein_coding"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "gene_id": "ENSSSCG00000033941",
+        "transcript_id": "ENSSSCT00000082847",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19"
+      },
+      {
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "transcript_id": "ENSSSCT00000085579",
+        "gene_id": "ENSSSCG00000041649",
+        "strand": 1
+      },
+      {
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "transcript_id": "ENSSSCT00000086417",
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1,
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "variant_allele": "C"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "strand": 1,
+    "input": "rs7606293073",
+    "id": "rs7606293073",
+    "colocated_variants": [
+      {
+        "id": "rs7606293073",
+        "start": 94626142,
+        "end": 94626142,
+        "allele_string": "T/C",
+        "strand": 1,
+        "variation_id": 29862633
+      }
+    ],
+    "start": 94626142,
+    "seq_region_name": "15",
+    "most_severe_consequence": "missense_variant"
+  },
+  {
+    "end": 94628214,
+    "allele_string": "G/A",
+    "transcript_consequences": [
+      {
+        "cdna_start": 332,
+        "protein_start": 76,
+        "variant_allele": "A",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "MSTN",
+        "cdna_end": 332,
+        "cds_start": 227,
+        "gene_id": "ENSSSCG00000016047",
+        "sift_score": 1,
+        "biotype": "protein_coding",
+        "protein_end": 76,
+        "amino_acids": "A/V",
+        "impact": "MODERATE",
+        "cds_end": 227,
+        "codons": "gCt/gTt",
+        "sift_prediction": "tolerated",
+        "transcript_id": "ENSSSCT00000017472",
+        "strand": -1
+      },
+      {
+        "transcript_id": "ENSSSCT00000043974",
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1,
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000076988",
+        "gene_id": "ENSSSCG00000033941",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "strand": 1,
+        "gene_id": "ENSSSCG00000033941",
+        "transcript_id": "ENSSSCT00000078171"
+      },
+      {
+        "transcript_id": "ENSSSCT00000082847",
+        "strand": 1,
+        "gene_id": "ENSSSCG00000033941",
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "gene_symbol_source": "HGNC",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "A",
+        "biotype": "protein_coding"
+      },
+      {
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000085579",
+        "gene_id": "ENSSSCG00000041649",
+        "impact": "MODIFIER",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "transcript_id": "ENSSSCT00000086417",
+        "strand": 1,
+        "gene_id": "ENSSSCG00000033941",
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "variant_allele": "A"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "strand": 1,
+    "input": "rs7606244926",
+    "id": "rs7606244926",
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "end": 94628214,
+        "allele_string": "G/A",
+        "variation_id": 29862854,
+        "id": "rs7606244926",
+        "start": 94628214
+      }
+    ],
+    "start": 94628214,
+    "seq_region_name": "15",
+    "most_severe_consequence": "missense_variant"
+  },
+  {
+    "id": "rs788663454",
+    "start": 94628218,
+    "colocated_variants": [
+      {
+        "start": 94628218,
+        "id": "rs788663454",
+        "variation_id": 29862862,
+        "allele_string": "C/G",
+        "end": 94628218,
+        "strand": 1
+      }
+    ],
+    "seq_region_name": "15",
+    "most_severe_consequence": "missense_variant",
+    "end": 94628218,
+    "allele_string": "C/G",
+    "transcript_consequences": [
+      {
+        "cdna_end": 328,
+        "gene_symbol": "MSTN",
+        "gene_symbol_source": "EntrezGene",
+        "sift_score": 0,
+        "gene_id": "ENSSSCG00000016047",
+        "cds_start": 223,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "variant_allele": "G",
+        "protein_start": 75,
+        "cdna_start": 328,
+        "impact": "MODERATE",
+        "codons": "Gat/Cat",
+        "cds_end": 223,
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000017472",
+        "sift_prediction": "deleterious",
+        "amino_acids": "D/H",
+        "protein_end": 75,
+        "biotype": "protein_coding"
+      },
+      {
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "strand": 1,
+        "gene_id": "ENSSSCG00000033941",
+        "transcript_id": "ENSSSCT00000043974",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "transcript_id": "ENSSSCT00000076988",
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "G",
+        "biotype": "protein_coding"
+      },
+      {
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000078171",
+        "gene_id": "ENSSSCG00000033941",
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "impact": "MODIFIER"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000082847",
+        "strand": 1,
+        "gene_id": "ENSSSCG00000033941",
+        "impact": "MODIFIER",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "gene_id": "ENSSSCG00000041649",
+        "transcript_id": "ENSSSCT00000085579",
+        "strand": 1,
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "G",
+        "biotype": "protein_coding"
+      },
+      {
+        "gene_id": "ENSSSCG00000033941",
+        "transcript_id": "ENSSSCT00000086417",
+        "strand": 1,
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "strand": 1,
+    "input": "rs788663454"
+  },
+  {
+    "id": "rs7606293332",
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "end": 94628284,
+        "allele_string": "G/T",
+        "variation_id": 29862886,
+        "id": "rs7606293332",
+        "start": 94628284
+      }
+    ],
+    "start": 94628284,
+    "seq_region_name": "15",
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "cdna_end": 262,
+        "gene_symbol_source": "EntrezGene",
+        "gene_symbol": "MSTN",
+        "gene_id": "ENSSSCG00000016047",
+        "sift_score": 0.14,
+        "cds_start": 157,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 262,
+        "protein_start": 53,
+        "variant_allele": "T",
+        "codons": "Cta/Ata",
+        "cds_end": 157,
+        "impact": "MODERATE",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000017472",
+        "sift_prediction": "tolerated",
+        "protein_end": 53,
+        "amino_acids": "L/I",
+        "biotype": "protein_coding"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "impact": "MODIFIER",
+        "transcript_id": "ENSSSCT00000043974",
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1,
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000076988",
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "impact": "MODIFIER",
+        "transcript_id": "ENSSSCT00000078171",
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1,
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000082847",
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol": "AKAP19",
+        "impact": "MODIFIER"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000085579",
+        "gene_id": "ENSSSCG00000041649",
+        "impact": "MODIFIER"
+      },
+      {
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_symbol": "AKAP19",
+        "hgnc_id": "HGNC:28191",
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "transcript_id": "ENSSSCT00000086417",
+        "gene_id": "ENSSSCG00000033941",
+        "strand": 1
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "end": 94628284,
+    "allele_string": "G/T",
+    "input": "rs7606293332"
+  }
+]

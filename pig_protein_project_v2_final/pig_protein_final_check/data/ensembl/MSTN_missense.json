@@ -1,0 +1,98 @@
+[
+  {
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "end": 94623732,
+    "start": 94623732,
+    "id": "rs692048318",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "15",
+    "alleles": [
+      "A",
+      "G"
+    ]
+  },
+  {
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "end": 94623794,
+    "start": 94623794,
+    "id": "rs701897317",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "seq_region_name": "15",
+    "assembly_name": "Sscrofa11.1",
+    "alleles": [
+      "G",
+      "T"
+    ]
+  },
+  {
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "id": "rs7606293073",
+    "start": 94626142,
+    "end": 94626142,
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "alleles": [
+      "T",
+      "C"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "15"
+  },
+  {
+    "strand": 1,
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "start": 94628214,
+    "end": 94628214,
+    "id": "rs7606244926",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "15"
+  },
+  {
+    "source": "EVA",
+    "consequence_type": "missense_variant",
+    "alleles": [
+      "C",
+      "G"
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "15",
+    "feature_type": "variation",
+    "strand": 1,
+    "clinical_significance": [],
+    "id": "rs788663454",
+    "start": 94628218,
+    "end": 94628218
+  },
+  {
+    "clinical_significance": [],
+    "strand": 1,
+    "feature_type": "variation",
+    "start": 94628284,
+    "end": 94628284,
+    "id": "rs7606293332",
+    "consequence_type": "missense_variant",
+    "source": "EVA",
+    "assembly_name": "Sscrofa11.1",
+    "seq_region_name": "15",
+    "alleles": [
+      "G",
+      "T"
+    ]
+  }
+]

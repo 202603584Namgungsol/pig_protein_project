@@ -1,0 +1,4618 @@
+[
+  {
+    "allele_string": "G/T",
+    "seq_region_name": "2",
+    "transcript_consequences": [
+      {
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ],
+        "transcript_id": "ENSSSCT00000014208",
+        "gene_id": "ENSSSCG00000012998",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "distance": 2960,
+        "strand": -1
+      },
+      {
+        "impact": "MODERATE",
+        "hgnc_id": "HGNC:1476",
+        "cds_start": 2269,
+        "amino_acids": "L/M",
+        "protein_start": 757,
+        "transcript_id": "ENSSSCT00000014210",
+        "codons": "Ctg/Atg",
+        "sift_score": 0.1,
+        "gene_id": "ENSSSCG00000012999",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "strand": -1,
+        "cds_end": 2269,
+        "protein_end": 757,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 2269,
+        "cdna_start": 2269,
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "distance": 352,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "T"
+      },
+      {
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "downstream_gene_variant"
+        ],
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "distance": 352
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "input": "rs335205349",
+    "start": 6998625,
+    "most_severe_consequence": "missense_variant",
+    "end": 6998625,
+    "id": "rs335205349",
+    "colocated_variants": [
+      {
+        "allele_string": "G/T",
+        "variation_id": 57338846,
+        "start": 6998625,
+        "end": 6998625,
+        "id": "rs335205349",
+        "strand": 1
+      }
+    ],
+    "strand": 1
+  },
+  {
+    "start": 6999039,
+    "input": "rs690726368",
+    "colocated_variants": [
+      {
+        "allele_string": "G/A",
+        "start": 6999039,
+        "variation_id": 57339173,
+        "strand": 1,
+        "end": 6999039,
+        "id": "rs690726368"
+      }
+    ],
+    "strand": 1,
+    "end": 6999039,
+    "most_severe_consequence": "missense_variant",
+    "id": "rs690726368",
+    "seq_region_name": "2",
+    "allele_string": "G/A",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ],
+        "impact": "MODIFIER",
+        "distance": 3374,
+        "strand": -1,
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "transcript_id": "ENSSSCT00000014208",
+        "gene_id": "ENSSSCG00000012998"
+      },
+      {
+        "transcript_id": "ENSSSCT00000014210",
+        "codons": "cCc/cTc",
+        "sift_score": 0.02,
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "strand": -1,
+        "cds_end": 2180,
+        "impact": "MODERATE",
+        "amino_acids": "P/L",
+        "cds_start": 2180,
+        "hgnc_id": "HGNC:1476",
+        "protein_start": 727,
+        "sift_prediction": "deleterious_low_confidence",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC",
+        "cdna_end": 2180,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 727,
+        "cdna_start": 2180
+      },
+      {
+        "cdna_end": 2588,
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "cdna_start": 2588,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315"
+      },
+      {
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "consequence_terms": [
+          "3_prime_UTR_variant"
+        ],
+        "cdna_start": 2579,
+        "cdna_end": 2579,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      }
+    ]
+  },
+  {
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "splice_region_variant",
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "LOW",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999"
+      },
+      {
+        "cds_end": 1351,
+        "strand": -1,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.34,
+        "transcript_id": "ENSSSCT00000059315",
+        "codons": "Ggc/Agc",
+        "protein_start": 451,
+        "amino_acids": "G/S",
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODERATE",
+        "cds_start": 1351,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "cdna_start": 1352,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 451,
+        "cdna_end": 1352
+      },
+      {
+        "consequence_terms": [
+          "splice_region_variant",
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "LOW",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "C/T",
+    "seq_region_name": "2",
+    "end": 7004361,
+    "most_severe_consequence": "missense_variant",
+    "id": "rs322918802",
+    "colocated_variants": [
+      {
+        "allele_string": "C/T",
+        "variation_id": 57342501,
+        "start": 7004361,
+        "id": "rs322918802",
+        "end": 7004361,
+        "strand": 1
+      }
+    ],
+    "strand": 1,
+    "input": "rs322918802",
+    "start": 7004361
+  },
+  {
+    "input": "rs7598418353",
+    "start": 7004376,
+    "most_severe_consequence": "missense_variant",
+    "end": 7004376,
+    "id": "rs7598418353",
+    "colocated_variants": [
+      {
+        "allele_string": "C/G",
+        "start": 7004376,
+        "variation_id": 57342516,
+        "strand": 1,
+        "id": "rs7598418353",
+        "end": 7004376
+      }
+    ],
+    "strand": 1,
+    "allele_string": "C/G",
+    "seq_region_name": "2",
+    "transcript_consequences": [
+      {
+        "protein_start": 507,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODERATE",
+        "amino_acids": "V/L",
+        "cds_start": 1519,
+        "strand": -1,
+        "cds_end": 1519,
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "codons": "Gtc/Ctc",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.27,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 507,
+        "cdna_end": 1519,
+        "cdna_start": 1519,
+        "gene_symbol_source": "HGNC",
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "CAPN1"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "cdna_start": 1337,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 446,
+        "cdna_end": 1337,
+        "strand": -1,
+        "cds_end": 1336,
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.31,
+        "codons": "Gtc/Ctc",
+        "transcript_id": "ENSSSCT00000059315",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "protein_start": 446,
+        "hgnc_id": "HGNC:1476",
+        "amino_acids": "V/L",
+        "impact": "MODERATE",
+        "cds_start": 1336
+      },
+      {
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol_source": "HGNC",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 446,
+        "cdna_end": 1337,
+        "cdna_start": 1337,
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.29,
+        "transcript_id": "ENSSSCT00000067293",
+        "codons": "Gtc/Ctc",
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "cds_end": 1336,
+        "strand": -1,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODERATE",
+        "amino_acids": "V/L",
+        "cds_start": 1336,
+        "protein_start": 446
+      }
+    ],
+    "assembly_name": "Sscrofa11.1"
+  },
+  {
+    "input": "rs7598406470",
+    "start": 7004484,
+    "end": 7004484,
+    "most_severe_consequence": "missense_variant",
+    "id": "rs7598406470",
+    "colocated_variants": [
+      {
+        "allele_string": "C/T",
+        "id": "rs7598406470",
+        "end": 7004484,
+        "strand": 1,
+        "variation_id": 57342607,
+        "start": 7004484
+      }
+    ],
+    "strand": 1,
+    "allele_string": "C/T",
+    "seq_region_name": "2",
+    "transcript_consequences": [
+      {
+        "protein_end": 471,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 1411,
+        "cdna_start": 1411,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_start": 471,
+        "hgnc_id": "HGNC:1476",
+        "cds_start": 1411,
+        "amino_acids": "D/N",
+        "impact": "MODERATE",
+        "cds_end": 1411,
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.05,
+        "codons": "Gac/Aac",
+        "transcript_id": "ENSSSCT00000014210",
+        "variant_allele": "T",
+        "biotype": "protein_coding"
+      },
+      {
+        "protein_start": 410,
+        "amino_acids": "D/N",
+        "hgnc_id": "HGNC:1476",
+        "cds_start": 1228,
+        "impact": "MODERATE",
+        "strand": -1,
+        "cds_end": 1228,
+        "transcript_id": "ENSSSCT00000059315",
+        "codons": "Gac/Aac",
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.03,
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 1229,
+        "protein_end": 410,
+        "cdna_start": 1229,
+        "gene_symbol_source": "HGNC",
+        "sift_prediction": "deleterious_low_confidence",
+        "gene_symbol": "CAPN1"
+      },
+      {
+        "protein_start": 410,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODERATE",
+        "amino_acids": "D/N",
+        "cds_start": 1228,
+        "strand": -1,
+        "cds_end": 1228,
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.03,
+        "codons": "Gac/Aac",
+        "transcript_id": "ENSSSCT00000067293",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "protein_end": 410,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 1229,
+        "cdna_start": 1229,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "deleterious_low_confidence"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "codons": "gaG/gaT",
+        "transcript_id": "ENSSSCT00000014210",
+        "sift_score": 0.46,
+        "gene_id": "ENSSSCG00000012999",
+        "strand": -1,
+        "cds_end": 1389,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODERATE",
+        "cds_start": 1389,
+        "amino_acids": "E/D",
+        "protein_start": 463,
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC",
+        "protein_end": 463,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 1389,
+        "cdna_start": 1389
+      },
+      {
+        "strand": -1,
+        "cds_end": 1206,
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.61,
+        "codons": "gaG/gaT",
+        "transcript_id": "ENSSSCT00000059315",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "protein_start": 402,
+        "amino_acids": "E/D",
+        "impact": "MODERATE",
+        "hgnc_id": "HGNC:1476",
+        "cds_start": 1206,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_end": 402,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 1207,
+        "cdna_start": 1207
+      },
+      {
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 1207,
+        "cdna_start": 1207,
+        "protein_end": 402,
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "amino_acids": "E/D",
+        "cds_start": 1206,
+        "impact": "MODERATE",
+        "protein_start": 402,
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.61,
+        "transcript_id": "ENSSSCT00000067293",
+        "codons": "gaG/gaT",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "cds_end": 1206,
+        "strand": -1
+      }
+    ],
+    "seq_region_name": "2",
+    "allele_string": "C/A",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "allele_string": "C/A",
+        "variation_id": 57342622,
+        "start": 7004506,
+        "id": "rs7598425233",
+        "end": 7004506,
+        "strand": 1
+      }
+    ],
+    "id": "rs7598425233",
+    "most_severe_consequence": "missense_variant",
+    "end": 7004506,
+    "start": 7004506,
+    "input": "rs7598425233"
+  },
+  {
+    "start": 7011547,
+    "input": "rs325281531",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "end": 7011547,
+        "id": "rs325281531",
+        "strand": 1,
+        "variation_id": 57347277,
+        "start": 7011547,
+        "allele_string": "C/A/G/T"
+      }
+    ],
+    "id": "rs325281531",
+    "most_severe_consequence": "missense_variant",
+    "end": 7011547,
+    "seq_region_name": "2",
+    "allele_string": "C/A/G/T",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_symbol": "CAPN1",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "strand": 1,
+        "cds_end": 4,
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_id": "ENSSSCG00000030977",
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "Cgg/Agg",
+        "protein_start": 2,
+        "amino_acids": "R",
+        "impact": "LOW",
+        "cds_start": 4,
+        "consequence_terms": [
+          "synonymous_variant"
+        ],
+        "cdna_end": 4,
+        "cdna_start": 4,
+        "protein_end": 2
+      },
+      {
+        "amino_acids": "R/G",
+        "cds_start": 4,
+        "impact": "MODERATE",
+        "protein_start": 2,
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "codons": "Cgg/Ggg",
+        "transcript_id": "ENSSSCT00000033232",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 0.03,
+        "cds_end": 4,
+        "strand": 1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 4,
+        "cdna_end": 4,
+        "protein_end": 2,
+        "sift_prediction": "deleterious_low_confidence"
+      },
+      {
+        "cdna_end": 4,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 4,
+        "protein_end": 2,
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_start": 2,
+        "impact": "MODERATE",
+        "amino_acids": "R/W",
+        "cds_start": 4,
+        "cds_end": 4,
+        "strand": 1,
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "codons": "Cgg/Tgg",
+        "transcript_id": "ENSSSCT00000033232",
+        "sift_score": 0.06,
+        "gene_id": "ENSSSCG00000030977"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "variant_allele": "G",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ]
+  },
+  {
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "A"
+      },
+      {
+        "strand": 1,
+        "cds_end": 5,
+        "codons": "cGg/cAg",
+        "transcript_id": "ENSSSCT00000033232",
+        "sift_score": 0.14,
+        "gene_id": "ENSSSCG00000030977",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "protein_start": 2,
+        "amino_acids": "R/Q",
+        "impact": "MODERATE",
+        "cds_start": 5,
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 2,
+        "cdna_start": 5,
+        "cdna_end": 5
+      },
+      {
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "G/A",
+    "seq_region_name": "2",
+    "end": 7011548,
+    "most_severe_consequence": "missense_variant",
+    "id": "rs336179032",
+    "colocated_variants": [
+      {
+        "allele_string": "G/A",
+        "variation_id": 57347294,
+        "start": 7011548,
+        "end": 7011548,
+        "id": "rs336179032",
+        "strand": 1
+      }
+    ],
+    "strand": 1,
+    "input": "rs336179032",
+    "start": 7011548
+  },
+  {
+    "most_severe_consequence": "missense_variant",
+    "end": 7011562,
+    "id": "rs696177355",
+    "colocated_variants": [
+      {
+        "allele_string": "C/G",
+        "end": 7011562,
+        "id": "rs696177355",
+        "strand": 1,
+        "variation_id": 57347305,
+        "start": 7011562
+      }
+    ],
+    "strand": 1,
+    "input": "rs696177355",
+    "start": 7011562,
+    "transcript_consequences": [
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "sift_prediction": "deleterious_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 7,
+        "cdna_end": 19,
+        "cdna_start": 19,
+        "cds_end": 19,
+        "strand": 1,
+        "sift_score": 0.02,
+        "gene_id": "ENSSSCG00000030977",
+        "codons": "Ctc/Gtc",
+        "transcript_id": "ENSSSCT00000033232",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "protein_start": 7,
+        "amino_acids": "L/V",
+        "cds_start": 19,
+        "impact": "MODERATE"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "G",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "C/G",
+    "seq_region_name": "2"
+  },
+  {
+    "most_severe_consequence": "missense_variant",
+    "end": 7011570,
+    "id": "rs713620351",
+    "colocated_variants": [
+      {
+        "allele_string": "C/A",
+        "id": "rs713620351",
+        "end": 7011570,
+        "strand": 1,
+        "variation_id": 57347328,
+        "start": 7011570
+      }
+    ],
+    "strand": 1,
+    "input": "rs713620351",
+    "start": 7011570,
+    "transcript_consequences": [
+      {
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 27,
+        "protein_end": 9,
+        "cdna_end": 27,
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_start": 9,
+        "amino_acids": "S/R",
+        "cds_start": 27,
+        "impact": "MODERATE",
+        "cds_end": 27,
+        "strand": 1,
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "agC/agA",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 0.03,
+        "variant_allele": "A",
+        "biotype": "protein_coding"
+      },
+      {
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "C/A",
+    "seq_region_name": "2"
+  },
+  {
+    "transcript_consequences": [
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 28,
+        "protein_end": 10,
+        "cdna_end": 28,
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "Cgc/Tgc",
+        "sift_score": 0.11,
+        "gene_id": "ENSSSCG00000030977",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "strand": 1,
+        "cds_end": 28,
+        "amino_acids": "R/C",
+        "impact": "MODERATE",
+        "cds_start": 28,
+        "protein_start": 10
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "C/T",
+    "seq_region_name": "2",
+    "end": 7011571,
+    "most_severe_consequence": "missense_variant",
+    "id": "rs331134835",
+    "colocated_variants": [
+      {
+        "allele_string": "C/T",
+        "end": 7011571,
+        "id": "rs331134835",
+        "strand": 1,
+        "variation_id": 57347338,
+        "start": 7011571
+      }
+    ],
+    "strand": 1,
+    "input": "rs331134835",
+    "start": 7011571
+  },
+  {
+    "transcript_consequences": [
+      {
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999"
+      },
+      {
+        "strand": 1,
+        "cds_end": 29,
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "cGc/cAc",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 0.13,
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "protein_start": 10,
+        "impact": "MODERATE",
+        "amino_acids": "R/H",
+        "cds_start": 29,
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_end": 10,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 29,
+        "cdna_start": 29
+      },
+      {
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 29,
+        "cdna_start": 29,
+        "protein_end": 10,
+        "sift_prediction": "deleterious_low_confidence",
+        "cds_start": 29,
+        "amino_acids": "R/P",
+        "impact": "MODERATE",
+        "protein_start": 10,
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "codons": "cGc/cCc",
+        "transcript_id": "ENSSSCT00000033232",
+        "sift_score": 0.03,
+        "gene_id": "ENSSSCG00000030977",
+        "strand": 1,
+        "cds_end": 29
+      },
+      {
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "C",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "G/A/C",
+    "seq_region_name": "2",
+    "id": "rs339357478",
+    "end": 7011572,
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "variation_id": 57347345,
+        "start": 7011572,
+        "id": "rs339357478",
+        "end": 7011572,
+        "strand": 1,
+        "allele_string": "G/A/C"
+      }
+    ],
+    "input": "rs339357478",
+    "start": 7011572
+  },
+  {
+    "input": "rs690455703",
+    "start": 7011577,
+    "most_severe_consequence": "missense_variant",
+    "end": 7011577,
+    "id": "rs690455703",
+    "colocated_variants": [
+      {
+        "end": 7011577,
+        "id": "rs690455703",
+        "strand": 1,
+        "variation_id": 57347368,
+        "start": 7011577,
+        "allele_string": "G/A"
+      }
+    ],
+    "strand": 1,
+    "allele_string": "G/A",
+    "seq_region_name": "2",
+    "transcript_consequences": [
+      {
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "strand": 1,
+        "cds_end": 34,
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "Gtg/Atg",
+        "sift_score": 0.04,
+        "gene_id": "ENSSSCG00000030977",
+        "protein_start": 12,
+        "amino_acids": "V/M",
+        "cds_start": 34,
+        "impact": "MODERATE",
+        "sift_prediction": "deleterious_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 34,
+        "protein_end": 12,
+        "cdna_end": 34
+      },
+      {
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1"
+  },
+  {
+    "seq_region_name": "2",
+    "allele_string": "A/G",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "impact": "MODERATE",
+        "amino_acids": "K/R",
+        "cds_start": 38,
+        "protein_start": 13,
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "sift_score": 0.08,
+        "gene_id": "ENSSSCG00000030977",
+        "codons": "aAg/aGg",
+        "transcript_id": "ENSSSCT00000033232",
+        "strand": 1,
+        "cds_end": 38,
+        "cdna_end": 38,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 38,
+        "protein_end": 13,
+        "sift_prediction": "tolerated_low_confidence"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "G",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "start": 7011581,
+    "input": "rs699001447",
+    "colocated_variants": [
+      {
+        "allele_string": "A/G",
+        "variation_id": 57347383,
+        "start": 7011581,
+        "id": "rs699001447",
+        "end": 7011581,
+        "strand": 1
+      }
+    ],
+    "strand": 1,
+    "end": 7011581,
+    "most_severe_consequence": "missense_variant",
+    "id": "rs699001447"
+  },
+  {
+    "input": "rs691513006",
+    "start": 7011587,
+    "end": 7011587,
+    "most_severe_consequence": "missense_variant",
+    "id": "rs691513006",
+    "colocated_variants": [
+      {
+        "allele_string": "G/T",
+        "variation_id": 57347399,
+        "start": 7011587,
+        "id": "rs691513006",
+        "end": 7011587,
+        "strand": 1
+      }
+    ],
+    "strand": 1,
+    "allele_string": "G/T",
+    "seq_region_name": "2",
+    "transcript_consequences": [
+      {
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "cdna_start": 44,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 44,
+        "protein_end": 15,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "codons": "tGg/tTg",
+        "transcript_id": "ENSSSCT00000033232",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 1,
+        "cds_end": 44,
+        "strand": 1,
+        "impact": "MODERATE",
+        "cds_start": 44,
+        "amino_acids": "W/L",
+        "protein_start": 15
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315"
+      },
+      {
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "assembly_name": "Sscrofa11.1"
+  },
+  {
+    "colocated_variants": [
+      {
+        "end": 7011598,
+        "id": "rs319078498",
+        "strand": 1,
+        "variation_id": 57347408,
+        "start": 7011598,
+        "allele_string": "C/T"
+      }
+    ],
+    "strand": 1,
+    "most_severe_consequence": "missense_variant",
+    "end": 7011598,
+    "id": "rs319078498",
+    "start": 7011598,
+    "input": "rs319078498",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1
+      },
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 55,
+        "protein_end": 19,
+        "cdna_start": 55,
+        "cds_end": 55,
+        "strand": 1,
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "sift_score": 1,
+        "gene_id": "ENSSSCG00000030977",
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "Cgt/Tgt",
+        "protein_start": 19,
+        "cds_start": 55,
+        "amino_acids": "R/C",
+        "impact": "MODERATE"
+      },
+      {
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      }
+    ],
+    "seq_region_name": "2",
+    "allele_string": "C/T"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "G",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 76,
+        "cdna_start": 76,
+        "protein_end": 26,
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_start": 26,
+        "impact": "MODERATE",
+        "cds_start": 76,
+        "amino_acids": "T/A",
+        "cds_end": 76,
+        "strand": 1,
+        "codons": "Aca/Gca",
+        "transcript_id": "ENSSSCT00000033232",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 1,
+        "variant_allele": "G",
+        "biotype": "protein_coding"
+      },
+      {
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "seq_region_name": "2",
+    "allele_string": "A/G",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "allele_string": "A/G",
+        "strand": 1,
+        "end": 7011619,
+        "id": "rs699934862",
+        "start": 7011619,
+        "variation_id": 57347440
+      }
+    ],
+    "id": "rs699934862",
+    "most_severe_consequence": "missense_variant",
+    "end": 7011619,
+    "start": 7011619,
+    "input": "rs699934862"
+  },
+  {
+    "seq_region_name": "2",
+    "allele_string": "G/A",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "protein_end": 32,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 95,
+        "cdna_start": 95,
+        "sift_prediction": "tolerated_low_confidence",
+        "amino_acids": "R/K",
+        "cds_start": 95,
+        "impact": "MODERATE",
+        "protein_start": 32,
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "codons": "aGa/aAa",
+        "transcript_id": "ENSSSCT00000033232",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 1,
+        "strand": 1,
+        "cds_end": 95
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "start": 7011638,
+    "input": "rs330814145",
+    "colocated_variants": [
+      {
+        "end": 7011638,
+        "id": "rs330814145",
+        "strand": 1,
+        "variation_id": 57347451,
+        "start": 7011638,
+        "allele_string": "G/A"
+      }
+    ],
+    "strand": 1,
+    "end": 7011638,
+    "most_severe_consequence": "missense_variant",
+    "id": "rs330814145"
+  },
+  {
+    "start": 7011640,
+    "input": "rs695378221",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "start": 7011640,
+        "variation_id": 57347463,
+        "strand": 1,
+        "id": "rs695378221",
+        "end": 7011640,
+        "allele_string": "A/G"
+      }
+    ],
+    "id": "rs695378221",
+    "end": 7011640,
+    "most_severe_consequence": "missense_variant",
+    "seq_region_name": "2",
+    "allele_string": "A/G",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "cdna_start": 97,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 33,
+        "cdna_end": 97,
+        "sift_prediction": "tolerated_low_confidence",
+        "amino_acids": "I/V",
+        "cds_start": 97,
+        "impact": "MODERATE",
+        "protein_start": 33,
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "Ata/Gta",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 1,
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "cds_end": 97,
+        "strand": 1
+      },
+      {
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_symbol": "CAPN1",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "G",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      }
+    ]
+  },
+  {
+    "seq_region_name": "2",
+    "allele_string": "A/G",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "gene_symbol": "CAPN1",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999"
+      },
+      {
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "atA/atG",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 0.01,
+        "strand": 1,
+        "cds_end": 99,
+        "cds_start": 99,
+        "impact": "MODERATE",
+        "amino_acids": "I/M",
+        "protein_start": 33,
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 33,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 99,
+        "cdna_start": 99
+      },
+      {
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC",
+        "strand": -1
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "G",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999"
+      }
+    ],
+    "start": 7011642,
+    "input": "rs700612178",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "allele_string": "A/G",
+        "start": 7011642,
+        "variation_id": 57347471,
+        "strand": 1,
+        "id": "rs700612178",
+        "end": 7011642
+      }
+    ],
+    "id": "rs700612178",
+    "end": 7011642,
+    "most_severe_consequence": "missense_variant"
+  },
+  {
+    "seq_region_name": "2",
+    "allele_string": "G/C",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 107,
+        "cdna_start": 107,
+        "protein_end": 36,
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "sift_score": 1,
+        "gene_id": "ENSSSCG00000030977",
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "cGg/cCg",
+        "strand": 1,
+        "cds_end": 107,
+        "cds_start": 107,
+        "impact": "MODERATE",
+        "amino_acids": "R/P",
+        "protein_start": 36
+      },
+      {
+        "variant_allele": "C",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "start": 7011650,
+    "input": "rs341545438",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "variation_id": 57347484,
+        "start": 7011650,
+        "end": 7011650,
+        "id": "rs341545438",
+        "strand": 1,
+        "allele_string": "G/C"
+      }
+    ],
+    "id": "rs341545438",
+    "most_severe_consequence": "missense_variant",
+    "end": 7011650
+  },
+  {
+    "seq_region_name": "2",
+    "allele_string": "C/A",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding"
+      },
+      {
+        "impact": "MODERATE",
+        "amino_acids": "P/Q",
+        "cds_start": 113,
+        "protein_start": 38,
+        "codons": "cCg/cAg",
+        "transcript_id": "ENSSSCT00000033232",
+        "sift_score": 0.08,
+        "gene_id": "ENSSSCG00000030977",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "strand": 1,
+        "cds_end": 113,
+        "cdna_end": 113,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 38,
+        "cdna_start": 113,
+        "sift_prediction": "tolerated_low_confidence"
+      },
+      {
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      }
+    ],
+    "start": 7011656,
+    "input": "rs321559288",
+    "colocated_variants": [
+      {
+        "id": "rs321559288",
+        "end": 7011656,
+        "strand": 1,
+        "variation_id": 57347489,
+        "start": 7011656,
+        "allele_string": "C/A"
+      }
+    ],
+    "strand": 1,
+    "most_severe_consequence": "missense_variant",
+    "end": 7011656,
+    "id": "rs321559288"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "variant_allele": "C",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding"
+      },
+      {
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 136,
+        "protein_end": 46,
+        "cdna_end": 136,
+        "sift_prediction": "deleterious_low_confidence",
+        "amino_acids": "I/L",
+        "impact": "MODERATE",
+        "cds_start": 136,
+        "protein_start": 46,
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "Ata/Cta",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 0.03,
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "strand": 1,
+        "cds_end": 136
+      },
+      {
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "variant_allele": "C",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "C",
+        "biotype": "protein_coding"
+      }
+    ],
+    "seq_region_name": "2",
+    "allele_string": "A/C",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "start": 7011679,
+        "variation_id": 57347500,
+        "strand": 1,
+        "end": 7011679,
+        "id": "rs329177363",
+        "allele_string": "A/C"
+      }
+    ],
+    "id": "rs329177363",
+    "end": 7011679,
+    "most_severe_consequence": "missense_variant",
+    "start": 7011679,
+    "input": "rs329177363"
+  },
+  {
+    "start": 7011692,
+    "input": "rs340179462",
+    "colocated_variants": [
+      {
+        "end": 7011692,
+        "id": "rs340179462",
+        "strand": 1,
+        "variation_id": 57347524,
+        "start": 7011692,
+        "allele_string": "G/A"
+      }
+    ],
+    "strand": 1,
+    "end": 7011692,
+    "most_severe_consequence": "missense_variant",
+    "id": "rs340179462",
+    "seq_region_name": "2",
+    "allele_string": "G/A",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "impact": "MODERATE",
+        "amino_acids": "R/K",
+        "cds_start": 149,
+        "protein_start": 50,
+        "sift_score": 1,
+        "gene_id": "ENSSSCG00000030977",
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "aGa/aAa",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "strand": 1,
+        "cds_end": 149,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 50,
+        "cdna_end": 149,
+        "cdna_start": 149,
+        "sift_prediction": "tolerated_low_confidence"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ]
+  },
+  {
+    "seq_region_name": "2",
+    "allele_string": "A/C",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "C",
+        "biotype": "protein_coding"
+      },
+      {
+        "sift_prediction": "deleterious_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 58,
+        "cdna_end": 173,
+        "cdna_start": 173,
+        "strand": 1,
+        "cds_end": 173,
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "sift_score": 0.02,
+        "gene_id": "ENSSSCG00000030977",
+        "codons": "aAg/aCg",
+        "transcript_id": "ENSSSCT00000033232",
+        "protein_start": 58,
+        "impact": "MODERATE",
+        "cds_start": 173,
+        "amino_acids": "K/T"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "C"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      }
+    ],
+    "start": 7011716,
+    "input": "rs711738537",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "allele_string": "A/C",
+        "strand": 1,
+        "id": "rs711738537",
+        "end": 7011716,
+        "start": 7011716,
+        "variation_id": 57347585
+      }
+    ],
+    "id": "rs711738537",
+    "most_severe_consequence": "missense_variant",
+    "end": 7011716
+  },
+  {
+    "allele_string": "G/A",
+    "seq_region_name": "2",
+    "transcript_consequences": [
+      {
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 182,
+        "cdna_start": 182,
+        "protein_end": 61,
+        "cds_end": 182,
+        "strand": 1,
+        "codons": "gGt/gAt",
+        "transcript_id": "ENSSSCT00000033232",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 1,
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "protein_start": 61,
+        "impact": "MODERATE",
+        "cds_start": 182,
+        "amino_acids": "G/D"
+      },
+      {
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "input": "rs698728214",
+    "start": 7011725,
+    "id": "rs698728214",
+    "most_severe_consequence": "missense_variant",
+    "end": 7011725,
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "start": 7011725,
+        "variation_id": 57347594,
+        "strand": 1,
+        "end": 7011725,
+        "id": "rs698728214",
+        "allele_string": "G/A"
+      }
+    ]
+  },
+  {
+    "transcript_consequences": [
+      {
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "cdna_start": 194,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 194,
+        "protein_end": 65,
+        "cds_end": 194,
+        "strand": 1,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 1,
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "aCg/aTg",
+        "protein_start": 65,
+        "impact": "MODERATE",
+        "cds_start": 194,
+        "amino_acids": "T/M"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "C/T",
+    "seq_region_name": "2",
+    "id": "rs706875912",
+    "most_severe_consequence": "missense_variant",
+    "end": 7011737,
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "allele_string": "C/T",
+        "variation_id": 57347604,
+        "start": 7011737,
+        "id": "rs706875912",
+        "end": 7011737,
+        "strand": 1
+      }
+    ],
+    "input": "rs706875912",
+    "start": 7011737
+  },
+  {
+    "transcript_consequences": [
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "strand": 1,
+        "cds_end": 211,
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 0,
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "Cgc/Tgc",
+        "protein_start": 71,
+        "amino_acids": "R/C",
+        "impact": "MODERATE",
+        "cds_start": 211,
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 71,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 211,
+        "cdna_start": 211
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "C/T",
+    "seq_region_name": "2",
+    "id": "rs342118315",
+    "end": 7011754,
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "end": 7011754,
+        "id": "rs342118315",
+        "start": 7011754,
+        "variation_id": 57347618,
+        "allele_string": "C/T"
+      }
+    ],
+    "input": "rs342118315",
+    "start": 7011754
+  },
+  {
+    "input": "rs322943115",
+    "start": 7011755,
+    "id": "rs322943115",
+    "most_severe_consequence": "missense_variant",
+    "end": 7011755,
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "id": "rs322943115",
+        "end": 7011755,
+        "strand": 1,
+        "variation_id": 57347625,
+        "start": 7011755,
+        "allele_string": "G/A"
+      }
+    ],
+    "allele_string": "G/A",
+    "seq_region_name": "2",
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999"
+      },
+      {
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "cGc/cAc",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 0.02,
+        "strand": 1,
+        "cds_end": 212,
+        "amino_acids": "R/H",
+        "impact": "MODERATE",
+        "cds_start": 212,
+        "protein_start": 71,
+        "sift_prediction": "deleterious_low_confidence",
+        "protein_end": 71,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 212,
+        "cdna_end": 212
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1"
+  },
+  {
+    "transcript_consequences": [
+      {
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "variant_allele": "C",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1
+      },
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 215,
+        "cdna_start": 215,
+        "protein_end": 72,
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 0.09,
+        "codons": "aTg/aCg",
+        "transcript_id": "ENSSSCT00000033232",
+        "strand": 1,
+        "cds_end": 215,
+        "impact": "MODERATE",
+        "cds_start": 215,
+        "amino_acids": "M/T",
+        "protein_start": 72
+      },
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "gene_symbol": "CAPN1"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "C",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "T/C",
+    "seq_region_name": "2",
+    "id": "rs334284130",
+    "end": 7011758,
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "id": "rs334284130",
+        "end": 7011758,
+        "strand": 1,
+        "variation_id": 57347632,
+        "start": 7011758,
+        "allele_string": "T/C"
+      }
+    ],
+    "input": "rs334284130",
+    "start": 7011758
+  },
+  {
+    "input": "rs344042875",
+    "start": 7011766,
+    "id": "rs344042875",
+    "end": 7011766,
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "allele_string": "C/T",
+        "variation_id": 57347655,
+        "start": 7011766,
+        "end": 7011766,
+        "id": "rs344042875",
+        "strand": 1
+      }
+    ],
+    "allele_string": "C/T",
+    "seq_region_name": "2",
+    "transcript_consequences": [
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "strand": 1,
+        "cds_end": 223,
+        "codons": "Ccc/Tcc",
+        "transcript_id": "ENSSSCT00000033232",
+        "gene_id": "ENSSSCG00000030977",
+        "sift_score": 0,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "protein_start": 75,
+        "amino_acids": "P/S",
+        "impact": "MODERATE",
+        "cds_start": 223,
+        "sift_prediction": "deleterious_low_confidence",
+        "cdna_end": 223,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 75,
+        "cdna_start": 223
+      },
+      {
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "assembly_name": "Sscrofa11.1"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999"
+      },
+      {
+        "impact": "MODERATE",
+        "amino_acids": "E/K",
+        "cds_start": 235,
+        "protein_start": 79,
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "codons": "Gag/Aag",
+        "transcript_id": "ENSSSCT00000033232",
+        "sift_score": 0.05,
+        "gene_id": "ENSSSCG00000030977",
+        "strand": 1,
+        "cds_end": 235,
+        "cdna_end": 235,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 79,
+        "cdna_start": 235,
+        "sift_prediction": "tolerated_low_confidence"
+      },
+      {
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      }
+    ],
+    "seq_region_name": "2",
+    "allele_string": "G/A",
+    "colocated_variants": [
+      {
+        "allele_string": "G/A",
+        "strand": 1,
+        "id": "rs711922243",
+        "end": 7011778,
+        "start": 7011778,
+        "variation_id": 57347666
+      }
+    ],
+    "strand": 1,
+    "most_severe_consequence": "missense_variant",
+    "end": 7011778,
+    "id": "rs711922243",
+    "start": 7011778,
+    "input": "rs711922243"
+  },
+  {
+    "id": "rs325256959",
+    "end": 7011796,
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "start": 7011796,
+        "variation_id": 57347672,
+        "strand": 1,
+        "id": "rs325256959",
+        "end": 7011796,
+        "allele_string": "C/T"
+      }
+    ],
+    "input": "rs325256959",
+    "start": 7011796,
+    "transcript_consequences": [
+      {
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "cds_start": 253,
+        "amino_acids": "P/S",
+        "impact": "MODERATE",
+        "protein_start": 85,
+        "sift_score": 0,
+        "gene_id": "ENSSSCG00000030977",
+        "codons": "Ccg/Tcg",
+        "transcript_id": "ENSSSCT00000033232",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "strand": 1,
+        "cds_end": 253,
+        "cdna_start": 253,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 85,
+        "cdna_end": 253,
+        "sift_prediction": "deleterious_low_confidence"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER"
+      },
+      {
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "C/T",
+    "seq_region_name": "2"
+  },
+  {
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "start": 7011802,
+        "variation_id": 57347703,
+        "strand": 1,
+        "id": "rs694657518",
+        "end": 7011802,
+        "allele_string": "G/A"
+      }
+    ],
+    "id": "rs694657518",
+    "most_severe_consequence": "missense_variant",
+    "end": 7011802,
+    "start": 7011802,
+    "input": "rs694657518",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      },
+      {
+        "impact": "MODERATE",
+        "cds_start": 259,
+        "amino_acids": "V/I",
+        "protein_start": 87,
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "sift_score": 1,
+        "gene_id": "ENSSSCG00000030977",
+        "codons": "Gtc/Atc",
+        "transcript_id": "ENSSSCT00000033232",
+        "strand": 1,
+        "cds_end": 259,
+        "cdna_start": 259,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 87,
+        "cdna_end": 259,
+        "sift_prediction": "tolerated_low_confidence"
+      },
+      {
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476"
+      },
+      {
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "seq_region_name": "2",
+    "allele_string": "G/A"
+  },
+  {
+    "transcript_consequences": [
+      {
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 305,
+        "cdna_start": 305,
+        "protein_end": 102,
+        "cds_end": 305,
+        "strand": 1,
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "transcript_id": "ENSSSCT00000033232",
+        "codons": "gCt/gTt",
+        "sift_score": 0.07,
+        "gene_id": "ENSSSCG00000030977",
+        "protein_start": 102,
+        "impact": "MODERATE",
+        "amino_acids": "A/V",
+        "cds_start": 305
+      },
+      {
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "strand": -1,
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:1476",
+        "consequence_terms": [
+          "intron_variant"
+        ]
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "C/T",
+    "seq_region_name": "2",
+    "id": "rs709598624",
+    "end": 7011848,
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "id": "rs709598624",
+        "end": 7011848,
+        "strand": 1,
+        "variation_id": 57347710,
+        "start": 7011848,
+        "allele_string": "C/T"
+      }
+    ],
+    "input": "rs709598624",
+    "start": 7011848
+  },
+  {
+    "seq_region_name": "2",
+    "allele_string": "G/T",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol_source": "HGNC",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 426,
+        "cdna_start": 1278,
+        "cdna_end": 1278,
+        "sift_score": 1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000014210",
+        "codons": "aaC/aaA",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "strand": -1,
+        "cds_end": 1278,
+        "impact": "MODERATE",
+        "hgnc_id": "HGNC:1476",
+        "amino_acids": "N/K",
+        "cds_start": 1278,
+        "protein_start": 426
+      },
+      {
+        "protein_end": 365,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 1096,
+        "cdna_start": 1096,
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODERATE",
+        "cds_start": 1095,
+        "amino_acids": "N/K",
+        "protein_start": 365,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "sift_score": 1,
+        "gene_id": "ENSSSCG00000012999",
+        "codons": "aaC/aaA",
+        "transcript_id": "ENSSSCT00000059315",
+        "cds_end": 1095,
+        "strand": -1
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 1096,
+        "cdna_end": 1096,
+        "protein_end": 365,
+        "strand": -1,
+        "cds_end": 1095,
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 1,
+        "transcript_id": "ENSSSCT00000067293",
+        "codons": "aaC/aaA",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "protein_start": 365,
+        "amino_acids": "N/K",
+        "cds_start": 1095,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODERATE"
+      }
+    ],
+    "start": 7017856,
+    "input": "rs7598391317",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "allele_string": "G/T",
+        "id": "rs7598391317",
+        "end": 7017856,
+        "strand": 1,
+        "variation_id": 57351213,
+        "start": 7017856
+      }
+    ],
+    "id": "rs7598391317",
+    "end": 7017856,
+    "most_severe_consequence": "missense_variant"
+  },
+  {
+    "transcript_consequences": [
+      {
+        "amino_acids": "A/T",
+        "cds_start": 1252,
+        "impact": "MODERATE",
+        "hgnc_id": "HGNC:1476",
+        "protein_start": 418,
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "codons": "Gcg/Acg",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.11,
+        "cds_end": 1252,
+        "strand": -1,
+        "cdna_end": 1252,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 1252,
+        "protein_end": 418,
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "transcript_id": "ENSSSCT00000059315",
+        "codons": "Gcg/Acg",
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.09,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "cds_end": 1069,
+        "strand": -1,
+        "amino_acids": "A/T",
+        "impact": "MODERATE",
+        "cds_start": 1069,
+        "hgnc_id": "HGNC:1476",
+        "protein_start": 357,
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 1070,
+        "cdna_start": 1070,
+        "protein_end": 357
+      },
+      {
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "transcript_id": "ENSSSCT00000067293",
+        "codons": "Gcg/Acg",
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.11,
+        "cds_end": 1069,
+        "strand": -1,
+        "hgnc_id": "HGNC:1476",
+        "amino_acids": "A/T",
+        "cds_start": 1069,
+        "impact": "MODERATE",
+        "protein_start": 357,
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC",
+        "cdna_end": 1070,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 1070,
+        "protein_end": 357
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "C/T",
+    "seq_region_name": "2",
+    "most_severe_consequence": "missense_variant",
+    "end": 7017882,
+    "id": "rs344396595",
+    "colocated_variants": [
+      {
+        "allele_string": "C/T",
+        "start": 7017882,
+        "variation_id": 57351234,
+        "strand": 1,
+        "id": "rs344396595",
+        "end": 7017882
+      }
+    ],
+    "strand": 1,
+    "input": "rs344396595",
+    "start": 7017882
+  },
+  {
+    "start": 7019021,
+    "input": "rs318874941",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "end": 7019021,
+        "id": "rs318874941",
+        "start": 7019021,
+        "variation_id": 57351843,
+        "allele_string": "C/T"
+      }
+    ],
+    "id": "rs318874941",
+    "end": 7019021,
+    "most_severe_consequence": "missense_variant",
+    "seq_region_name": "2",
+    "allele_string": "C/T",
+    "assembly_name": "Sscrofa11.1",
+    "transcript_consequences": [
+      {
+        "cdna_end": 952,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 952,
+        "protein_end": 318,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_start": 318,
+        "hgnc_id": "HGNC:1476",
+        "amino_acids": "V/I",
+        "cds_start": 952,
+        "impact": "MODERATE",
+        "cds_end": 952,
+        "strand": -1,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "sift_score": 0.09,
+        "gene_id": "ENSSSCG00000012999",
+        "codons": "Gtt/Att",
+        "transcript_id": "ENSSSCT00000014210"
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 257,
+        "cdna_start": 770,
+        "cdna_end": 770,
+        "cds_end": 769,
+        "strand": -1,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.09,
+        "codons": "Gtt/Att",
+        "transcript_id": "ENSSSCT00000059315",
+        "protein_start": 257,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODERATE",
+        "cds_start": 769,
+        "amino_acids": "V/I"
+      },
+      {
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "transcript_id": "ENSSSCT00000067293",
+        "codons": "Gtt/Att",
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.09,
+        "strand": -1,
+        "cds_end": 769,
+        "cds_start": 769,
+        "impact": "MODERATE",
+        "amino_acids": "V/I",
+        "hgnc_id": "HGNC:1476",
+        "protein_start": 257,
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC",
+        "protein_end": 257,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_end": 770,
+        "cdna_start": 770
+      }
+    ]
+  },
+  {
+    "transcript_consequences": [
+      {
+        "codons": "Ctg/Atg",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0,
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "cds_end": 796,
+        "strand": -1,
+        "amino_acids": "L/M",
+        "hgnc_id": "HGNC:1476",
+        "cds_start": 796,
+        "impact": "MODERATE",
+        "protein_start": 266,
+        "sift_prediction": "deleterious_low_confidence",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 796,
+        "cdna_end": 796,
+        "protein_end": 266
+      },
+      {
+        "protein_start": 205,
+        "amino_acids": "L/M",
+        "hgnc_id": "HGNC:1476",
+        "cds_start": 613,
+        "impact": "MODERATE",
+        "cds_end": 613,
+        "strand": -1,
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0,
+        "codons": "Ctg/Atg",
+        "transcript_id": "ENSSSCT00000059315",
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 205,
+        "cdna_end": 614,
+        "cdna_start": 614,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "deleterious_low_confidence"
+      },
+      {
+        "protein_start": 205,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODERATE",
+        "cds_start": 613,
+        "amino_acids": "L/M",
+        "strand": -1,
+        "cds_end": 613,
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "sift_score": 0,
+        "gene_id": "ENSSSCG00000012999",
+        "codons": "Ctg/Atg",
+        "transcript_id": "ENSSSCT00000067293",
+        "protein_end": 205,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 614,
+        "cdna_end": 614,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "deleterious_low_confidence"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "G/T",
+    "seq_region_name": "2",
+    "id": "rs713548806",
+    "end": 7019958,
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "allele_string": "G/T",
+        "variation_id": 57352452,
+        "start": 7019958,
+        "end": 7019958,
+        "id": "rs713548806",
+        "strand": 1
+      }
+    ],
+    "input": "rs713548806",
+    "start": 7019958
+  },
+  {
+    "id": "rs692163821",
+    "end": 7020113,
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "colocated_variants": [
+      {
+        "variation_id": 57352558,
+        "start": 7020113,
+        "id": "rs692163821",
+        "end": 7020113,
+        "strand": 1,
+        "allele_string": "G/C"
+      }
+    ],
+    "input": "rs692163821",
+    "start": 7020113,
+    "transcript_consequences": [
+      {
+        "cds_start": 727,
+        "hgnc_id": "HGNC:1476",
+        "impact": "MODERATE",
+        "amino_acids": "Q/E",
+        "protein_start": 243,
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "transcript_id": "ENSSSCT00000014210",
+        "codons": "Caa/Gaa",
+        "sift_score": 1,
+        "gene_id": "ENSSSCG00000012999",
+        "strand": -1,
+        "cds_end": 727,
+        "cdna_end": 727,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_end": 243,
+        "cdna_start": 727,
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "CAPN1",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "cdna_end": 545,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 545,
+        "protein_end": 182,
+        "gene_symbol_source": "HGNC",
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol": "CAPN1",
+        "protein_start": 182,
+        "hgnc_id": "HGNC:1476",
+        "amino_acids": "Q/E",
+        "cds_start": 544,
+        "impact": "MODERATE",
+        "cds_end": 544,
+        "strand": -1,
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "transcript_id": "ENSSSCT00000059315",
+        "codons": "Caa/Gaa",
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 1
+      },
+      {
+        "cds_start": 544,
+        "impact": "MODERATE",
+        "hgnc_id": "HGNC:1476",
+        "amino_acids": "Q/E",
+        "protein_start": 182,
+        "sift_score": 1,
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "codons": "Caa/Gaa",
+        "biotype": "protein_coding",
+        "variant_allele": "C",
+        "cds_end": 544,
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "cdna_start": 545,
+        "protein_end": 182,
+        "cdna_end": 545,
+        "gene_symbol": "CAPN1",
+        "sift_prediction": "tolerated_low_confidence",
+        "gene_symbol_source": "HGNC"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "allele_string": "G/C",
+    "seq_region_name": "2"
+  },
+  {
+    "start": 7022275,
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "id": "rs318651007",
+        "end": 7022275,
+        "allele_string": "T/C",
+        "variation_id": 57353600,
+        "start": 7022275
+      }
+    ],
+    "input": "rs318651007",
+    "seq_region_name": "2",
+    "allele_string": "T/C",
+    "end": 7022275,
+    "id": "rs318651007",
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "protein_start": 137,
+        "strand": -1,
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 0.19,
+        "gene_id": "ENSSSCG00000012999",
+        "amino_acids": "N/S",
+        "cdna_start": 410,
+        "cdna_end": 410,
+        "gene_symbol": "CAPN1",
+        "protein_end": 137,
+        "cds_start": 410,
+        "biotype": "protein_coding",
+        "codons": "aAc/aGc",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "C",
+        "hgnc_id": "HGNC:1476",
+        "cds_end": 410
+      },
+      {
+        "codons": "aAc/aGc",
+        "biotype": "protein_coding",
+        "cds_end": 227,
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "C",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000059315",
+        "sift_score": 0.32,
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "protein_start": 76,
+        "strand": -1,
+        "gene_symbol": "CAPN1",
+        "cds_start": 227,
+        "protein_end": 76,
+        "cdna_start": 228,
+        "amino_acids": "N/S",
+        "cdna_end": 228,
+        "gene_id": "ENSSSCG00000012999"
+      },
+      {
+        "gene_symbol": "CAPN1",
+        "cds_start": 227,
+        "protein_end": 76,
+        "gene_id": "ENSSSCG00000012999",
+        "cdna_end": 228,
+        "cdna_start": 228,
+        "amino_acids": "N/S",
+        "sift_score": 0.32,
+        "protein_start": 76,
+        "strand": -1,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence",
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "C",
+        "cds_end": 227,
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000067293",
+        "codons": "aAc/aGc",
+        "biotype": "protein_coding"
+      }
+    ],
+    "strand": 1
+  },
+  {
+    "id": "rs326924458",
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "variant_allele": "G",
+        "hgnc_id": "HGNC:1476",
+        "cds_end": 344,
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol_source": "HGNC",
+        "codons": "aGc/aCc",
+        "biotype": "protein_coding",
+        "cds_start": 344,
+        "gene_symbol": "CAPN1",
+        "protein_end": 115,
+        "gene_id": "ENSSSCG00000012999",
+        "amino_acids": "S/T",
+        "cdna_start": 344,
+        "cdna_end": 344,
+        "sift_score": 1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 115,
+        "sift_prediction": "tolerated_low_confidence"
+      },
+      {
+        "sift_score": 1,
+        "protein_start": 54,
+        "impact": "MODERATE",
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence",
+        "cds_start": 161,
+        "gene_symbol": "CAPN1",
+        "protein_end": 54,
+        "gene_id": "ENSSSCG00000012999",
+        "cdna_end": 162,
+        "cdna_start": 162,
+        "amino_acids": "S/T",
+        "codons": "aGc/aCc",
+        "biotype": "protein_coding",
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "G",
+        "cds_end": 161,
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "sift_score": 1,
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 54,
+        "protein_end": 54,
+        "gene_symbol": "CAPN1",
+        "cds_start": 161,
+        "amino_acids": "S/T",
+        "cdna_start": 162,
+        "cdna_end": 162,
+        "gene_id": "ENSSSCG00000012999",
+        "codons": "aGc/aCc",
+        "biotype": "protein_coding",
+        "cds_end": 161,
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "G",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000067293"
+      }
+    ],
+    "start": 7022341,
+    "colocated_variants": [
+      {
+        "start": 7022341,
+        "variation_id": 57353634,
+        "end": 7022341,
+        "allele_string": "C/G",
+        "id": "rs326924458",
+        "strand": 1
+      }
+    ],
+    "allele_string": "C/G",
+    "input": "rs326924458",
+    "seq_region_name": "2",
+    "end": 7022341
+  },
+  {
+    "start": 7022401,
+    "colocated_variants": [
+      {
+        "variation_id": 57353659,
+        "start": 7022401,
+        "allele_string": "G/T",
+        "end": 7022401,
+        "id": "rs709174914",
+        "strand": 1
+      }
+    ],
+    "allele_string": "G/T",
+    "seq_region_name": "2",
+    "input": "rs709174914",
+    "end": 7022401,
+    "id": "rs709174914",
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol_source": "HGNC",
+        "cds_end": 284,
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "T",
+        "biotype": "protein_coding",
+        "codons": "gCc/gAc",
+        "cdna_start": 284,
+        "amino_acids": "A/D",
+        "cdna_end": 284,
+        "gene_id": "ENSSSCG00000012999",
+        "protein_end": 95,
+        "gene_symbol": "CAPN1",
+        "cds_start": 284,
+        "sift_prediction": "deleterious_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 95,
+        "sift_score": 0
+      },
+      {
+        "cds_start": 101,
+        "gene_symbol": "CAPN1",
+        "protein_end": 34,
+        "gene_id": "ENSSSCG00000012999",
+        "cdna_start": 102,
+        "amino_acids": "A/D",
+        "cdna_end": 102,
+        "sift_score": 0,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 34,
+        "strand": -1,
+        "impact": "MODERATE",
+        "sift_prediction": "deleterious_low_confidence",
+        "variant_allele": "T",
+        "hgnc_id": "HGNC:1476",
+        "cds_end": 101,
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000059315",
+        "codons": "gCc/gAc",
+        "biotype": "protein_coding"
+      },
+      {
+        "biotype": "protein_coding",
+        "codons": "gCc/gAc",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000067293",
+        "cds_end": 101,
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "T",
+        "sift_prediction": "deleterious_low_confidence",
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 34,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 0,
+        "cdna_end": 102,
+        "cdna_start": 102,
+        "amino_acids": "A/D",
+        "gene_id": "ENSSSCG00000012999",
+        "protein_end": 34,
+        "gene_symbol": "CAPN1",
+        "cds_start": 101
+      }
+    ]
+  },
+  {
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol_source": "HGNC",
+        "cds_end": 254,
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "C",
+        "biotype": "protein_coding",
+        "codons": "aAg/aGg",
+        "cdna_end": 254,
+        "amino_acids": "K/R",
+        "cdna_start": 254,
+        "gene_id": "ENSSSCG00000012999",
+        "cds_start": 254,
+        "gene_symbol": "CAPN1",
+        "protein_end": 85,
+        "sift_prediction": "tolerated_low_confidence",
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 85,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 1
+      },
+      {
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_start": 24,
+        "strand": -1,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_score": 1,
+        "cdna_end": 72,
+        "amino_acids": "K/R",
+        "cdna_start": 72,
+        "gene_id": "ENSSSCG00000012999",
+        "cds_start": 71,
+        "gene_symbol": "CAPN1",
+        "protein_end": 24,
+        "biotype": "protein_coding",
+        "codons": "aAg/aGg",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000059315",
+        "cds_end": 71,
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "C"
+      },
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "cdna_end": 72,
+        "amino_acids": "K/R",
+        "cdna_start": 72,
+        "gene_symbol": "CAPN1",
+        "protein_end": 24,
+        "cds_start": 71,
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 24,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 1,
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000067293",
+        "variant_allele": "C",
+        "hgnc_id": "HGNC:1476",
+        "cds_end": 71,
+        "biotype": "protein_coding",
+        "codons": "aAg/aGg"
+      }
+    ],
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "id": "rs7598409346",
+    "end": 7022431,
+    "allele_string": "T/C",
+    "seq_region_name": "2",
+    "input": "rs7598409346",
+    "colocated_variants": [
+      {
+        "end": 7022431,
+        "allele_string": "T/C",
+        "variation_id": 57353683,
+        "start": 7022431,
+        "strand": 1,
+        "id": "rs7598409346"
+      }
+    ],
+    "start": 7022431
+  },
+  {
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "protein_start": 82,
+        "impact": "MODERATE",
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 1,
+        "gene_id": "ENSSSCG00000012999",
+        "cdna_start": 245,
+        "amino_acids": "L/Q",
+        "cdna_end": 245,
+        "cds_start": 245,
+        "gene_symbol": "CAPN1",
+        "protein_end": 82,
+        "biotype": "protein_coding",
+        "codons": "cTg/cAg",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "T",
+        "hgnc_id": "HGNC:1476",
+        "cds_end": 245
+      },
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "cdna_start": 63,
+        "amino_acids": "L/Q",
+        "cdna_end": 63,
+        "gene_symbol": "CAPN1",
+        "cds_start": 62,
+        "protein_end": 21,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 21,
+        "strand": -1,
+        "impact": "MODERATE",
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 1,
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "T",
+        "hgnc_id": "HGNC:1476",
+        "cds_end": 62,
+        "biotype": "protein_coding",
+        "codons": "cTg/cAg"
+      },
+      {
+        "codons": "cTg/cAg",
+        "biotype": "protein_coding",
+        "cds_end": 62,
+        "variant_allele": "T",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000067293",
+        "sift_score": 1,
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "strand": -1,
+        "protein_start": 21,
+        "cds_start": 62,
+        "gene_symbol": "CAPN1",
+        "protein_end": 21,
+        "cdna_start": 63,
+        "amino_acids": "L/Q",
+        "cdna_end": 63,
+        "gene_id": "ENSSSCG00000012999"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "id": "rs7598407434",
+    "end": 7022440,
+    "allele_string": "A/T",
+    "seq_region_name": "2",
+    "input": "rs7598407434",
+    "colocated_variants": [
+      {
+        "variation_id": 57353690,
+        "start": 7022440,
+        "allele_string": "A/T",
+        "end": 7022440,
+        "id": "rs7598407434",
+        "strand": 1
+      }
+    ],
+    "start": 7022440
+  },
+  {
+    "start": 7022489,
+    "colocated_variants": [
+      {
+        "end": 7022489,
+        "allele_string": "C/T",
+        "variation_id": 57353705,
+        "start": 7022489,
+        "strand": 1,
+        "id": "rs7598415790"
+      }
+    ],
+    "allele_string": "C/T",
+    "seq_region_name": "2",
+    "input": "rs7598415790",
+    "end": 7022489,
+    "id": "rs7598415790",
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "gene_symbol": "CAPN1",
+        "protein_end": 66,
+        "cds_start": 196,
+        "gene_id": "ENSSSCG00000012999",
+        "amino_acids": "V/I",
+        "cdna_start": 196,
+        "cdna_end": 196,
+        "sift_score": 1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "impact": "MODERATE",
+        "protein_start": 66,
+        "strand": -1,
+        "sift_prediction": "tolerated_low_confidence",
+        "variant_allele": "T",
+        "hgnc_id": "HGNC:1476",
+        "cds_end": 196,
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000014210",
+        "codons": "Gtc/Atc",
+        "biotype": "protein_coding"
+      },
+      {
+        "strand": -1,
+        "protein_start": 5,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 1,
+        "gene_id": "ENSSSCG00000012999",
+        "cdna_end": 14,
+        "amino_acids": "V/I",
+        "cdna_start": 14,
+        "cds_start": 13,
+        "gene_symbol": "CAPN1",
+        "protein_end": 5,
+        "biotype": "protein_coding",
+        "codons": "Gtc/Atc",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000059315",
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "T",
+        "cds_end": 13
+      },
+      {
+        "biotype": "protein_coding",
+        "codons": "Gtc/Atc",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_symbol_source": "HGNC",
+        "cds_end": 13,
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "T",
+        "sift_prediction": "tolerated_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 5,
+        "impact": "MODERATE",
+        "strand": -1,
+        "sift_score": 1,
+        "amino_acids": "V/I",
+        "cdna_start": 14,
+        "cdna_end": 14,
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "protein_end": 5,
+        "cds_start": 13
+      }
+    ]
+  },
+  {
+    "colocated_variants": [
+      {
+        "allele_string": "T/G",
+        "end": 7022506,
+        "start": 7022506,
+        "variation_id": 57353728,
+        "strand": 1,
+        "id": "rs7598421306"
+      }
+    ],
+    "start": 7022506,
+    "regulatory_feature_consequences": [
+      {
+        "variant_allele": "G",
+        "impact": "MODIFIER",
+        "regulatory_feature_id": "ENSSSCR2_B3DM2",
+        "consequence_terms": [
+          "regulatory_region_variant"
+        ]
+      }
+    ],
+    "end": 7022506,
+    "seq_region_name": "2",
+    "input": "rs7598421306",
+    "allele_string": "T/G",
+    "id": "rs7598421306",
+    "transcript_consequences": [
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "cdna_end": 179,
+        "cdna_start": 179,
+        "amino_acids": "H/P",
+        "cds_start": 179,
+        "gene_symbol": "CAPN1",
+        "protein_end": 60,
+        "impact": "MODERATE",
+        "protein_start": 60,
+        "strand": -1,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "sift_prediction": "tolerated_low_confidence",
+        "sift_score": 0.25,
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000014210",
+        "variant_allele": "G",
+        "hgnc_id": "HGNC:1476",
+        "cds_end": 179,
+        "biotype": "protein_coding",
+        "codons": "cAc/cCc"
+      },
+      {
+        "gene_symbol": "CAPN1",
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "G",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol_source": "HGNC",
+        "gene_id": "ENSSSCG00000012999",
+        "distance": 4,
+        "biotype": "protein_coding",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ]
+      },
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "G",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol": "CAPN1",
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ],
+        "impact": "MODIFIER",
+        "strand": -1,
+        "biotype": "protein_coding",
+        "distance": 4
+      }
+    ],
+    "strand": 1,
+    "most_severe_consequence": "missense_variant",
+    "assembly_name": "Sscrofa11.1"
+  },
+  {
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "cds_end": 116,
+        "variant_allele": "T",
+        "hgnc_id": "HGNC:1476",
+        "transcript_id": "ENSSSCT00000014210",
+        "gene_symbol_source": "HGNC",
+        "codons": "cGg/cAg",
+        "biotype": "protein_coding",
+        "protein_end": 39,
+        "gene_symbol": "CAPN1",
+        "cds_start": 116,
+        "cdna_end": 116,
+        "amino_acids": "R/Q",
+        "cdna_start": 116,
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0.16,
+        "sift_prediction": "tolerated_low_confidence",
+        "protein_start": 39,
+        "strand": -1,
+        "impact": "MODERATE",
+        "consequence_terms": [
+          "missense_variant"
+        ]
+      },
+      {
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol_source": "HGNC",
+        "gene_id": "ENSSSCG00000012999",
+        "distance": 67,
+        "biotype": "protein_coding",
+        "impact": "MODIFIER",
+        "strand": -1,
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ]
+      },
+      {
+        "variant_allele": "T",
+        "gene_symbol": "CAPN1",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "distance": 67,
+        "biotype": "protein_coding",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ]
+      }
+    ],
+    "id": "rs338241918",
+    "allele_string": "C/T",
+    "input": "rs338241918",
+    "seq_region_name": "2",
+    "end": 7022569,
+    "regulatory_feature_consequences": [
+      {
+        "consequence_terms": [
+          "regulatory_region_variant"
+        ],
+        "regulatory_feature_id": "ENSSSCR2_B3DM2",
+        "impact": "MODIFIER",
+        "variant_allele": "T"
+      }
+    ],
+    "start": 7022569,
+    "colocated_variants": [
+      {
+        "strand": 1,
+        "id": "rs338241918",
+        "end": 7022569,
+        "allele_string": "C/T",
+        "start": 7022569,
+        "variation_id": 57353767
+      }
+    ]
+  },
+  {
+    "colocated_variants": [
+      {
+        "end": 7022581,
+        "allele_string": "G/A",
+        "variation_id": 57353788,
+        "start": 7022581,
+        "strand": 1,
+        "id": "rs710974386"
+      }
+    ],
+    "start": 7022581,
+    "regulatory_feature_consequences": [
+      {
+        "consequence_terms": [
+          "regulatory_region_variant"
+        ],
+        "regulatory_feature_id": "ENSSSCR2_B3DM2",
+        "impact": "MODIFIER",
+        "variant_allele": "A"
+      }
+    ],
+    "end": 7022581,
+    "seq_region_name": "2",
+    "input": "rs710974386",
+    "allele_string": "G/A",
+    "id": "rs710974386",
+    "transcript_consequences": [
+      {
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000014210",
+        "variant_allele": "A",
+        "hgnc_id": "HGNC:1476",
+        "cds_end": 104,
+        "biotype": "protein_coding",
+        "codons": "gCa/gTa",
+        "gene_id": "ENSSSCG00000012999",
+        "amino_acids": "A/V",
+        "cdna_start": 104,
+        "cdna_end": 104,
+        "gene_symbol": "CAPN1",
+        "cds_start": 104,
+        "protein_end": 35,
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "strand": -1,
+        "impact": "MODERATE",
+        "protein_start": 35,
+        "sift_prediction": "deleterious_low_confidence",
+        "sift_score": 0
+      },
+      {
+        "gene_id": "ENSSSCG00000012999",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "A",
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ],
+        "strand": -1,
+        "impact": "MODIFIER",
+        "biotype": "protein_coding",
+        "distance": 79
+      },
+      {
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ],
+        "impact": "MODIFIER",
+        "strand": -1,
+        "biotype": "protein_coding",
+        "distance": 79,
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000067293",
+        "variant_allele": "A",
+        "gene_symbol": "CAPN1",
+        "hgnc_id": "HGNC:1476"
+      }
+    ],
+    "strand": 1,
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant"
+  },
+  {
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "gene_symbol": "CAPN1",
+        "protein_end": 33,
+        "cds_start": 98,
+        "cdna_start": 98,
+        "amino_acids": "G/E",
+        "cdna_end": 98,
+        "gene_id": "ENSSSCG00000012999",
+        "sift_score": 0,
+        "sift_prediction": "deleterious_low_confidence",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "protein_start": 33,
+        "impact": "MODERATE",
+        "strand": -1,
+        "cds_end": 98,
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "T",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000014210",
+        "codons": "gGg/gAg",
+        "biotype": "protein_coding"
+      },
+      {
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ],
+        "strand": -1,
+        "impact": "MODIFIER",
+        "distance": 85,
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000059315",
+        "gene_id": "ENSSSCG00000012999",
+        "hgnc_id": "HGNC:1476",
+        "gene_symbol": "CAPN1",
+        "variant_allele": "T"
+      },
+      {
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ],
+        "impact": "MODIFIER",
+        "strand": -1,
+        "distance": 85,
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENSSSCT00000067293",
+        "gene_id": "ENSSSCG00000012999",
+        "gene_symbol": "CAPN1",
+        "hgnc_id": "HGNC:1476",
+        "variant_allele": "T"
+      }
+    ],
+    "assembly_name": "Sscrofa11.1",
+    "most_severe_consequence": "missense_variant",
+    "id": "rs3475961923",
+    "end": 7022587,
+    "allele_string": "C/T",
+    "seq_region_name": "2",
+    "input": "rs3475961923",
+    "colocated_variants": [
+      {
+        "end": 7022587,
+        "allele_string": "C/T",
+        "variation_id": 57353799,
+        "start": 7022587,
+        "strand": 1,
+        "id": "rs3475961923"
+      }
+    ],
+    "regulatory_feature_consequences": [
+      {
+        "regulatory_feature_id": "ENSSSCR2_B3DM2",
+        "impact": "MODIFIER",
+        "consequence_terms": [
+          "regulatory_region_variant"
+        ],
+        "variant_allele": "T"
+      }
+    ],
+    "start": 7022587
+  }
+]

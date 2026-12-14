@@ -1,0 +1,90 @@
+{
+  "description": "myostatin [Source:VGNC Symbol;Acc:VGNC:96320]",
+  "logic_name": "ensembl_sus_scrofa",
+  "source": "ensembl",
+  "start": 94620270,
+  "display_name": "MSTN",
+  "species": "sus_scrofa",
+  "strand": -1,
+  "seq_region_name": "15",
+  "version": 5,
+  "assembly_name": "Sscrofa11.1",
+  "end": 94628545,
+  "db_type": "core",
+  "biotype": "protein_coding",
+  "canonical_transcript": "ENSSSCT00000017472.5",
+  "object_type": "Gene",
+  "id": "ENSSSCG00000016047",
+  "Transcript": [
+    {
+      "Exon": [
+        {
+          "start": 94628068,
+          "species": "sus_scrofa",
+          "db_type": "core",
+          "seq_region_name": "15",
+          "version": 5,
+          "end": 94628545,
+          "assembly_name": "Sscrofa11.1",
+          "strand": -1,
+          "object_type": "Exon",
+          "id": "ENSSSCE00000138835"
+        },
+        {
+          "db_type": "core",
+          "species": "sus_scrofa",
+          "start": 94625885,
+          "end": 94626258,
+          "assembly_name": "Sscrofa11.1",
+          "version": 1,
+          "seq_region_name": "15",
+          "id": "ENSSSCE00000138836",
+          "strand": -1,
+          "object_type": "Exon"
+        },
+        {
+          "start": 94620270,
+          "species": "sus_scrofa",
+          "db_type": "core",
+          "seq_region_name": "15",
+          "version": 2,
+          "assembly_name": "Sscrofa11.1",
+          "end": 94623906,
+          "object_type": "Exon",
+          "strand": -1,
+          "id": "ENSSSCE00000319852"
+        }
+      ],
+      "biotype": "protein_coding",
+      "db_type": "core",
+      "length": 4489,
+      "object_type": "Transcript",
+      "id": "ENSSSCT00000017472",
+      "Translation": {
+        "version": 2,
+        "end": 94628440,
+        "Parent": "ENSSSCT00000017472",
+        "length": 375,
+        "object_type": "Translation",
+        "id": "ENSSSCP00000017001",
+        "start": 94623526,
+        "db_type": "core",
+        "species": "sus_scrofa"
+      },
+      "Parent": "ENSSSCG00000016047",
+      "is_canonical": 1,
+      "source": "ensembl",
+      "logic_name": "ensembl_sus_scrofa",
+      "ens_canon_extended": 0,
+      "gencode_primary": 0,
+      "start": 94620270,
+      "display_name": "MSTN-201",
+      "species": "sus_scrofa",
+      "strand": -1,
+      "version": 5,
+      "end": 94628545,
+      "assembly_name": "Sscrofa11.1",
+      "seq_region_name": "15"
+    }
+  ]
+}

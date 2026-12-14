@@ -1,0 +1,4 @@
+biopython==1.85
+pyteomics==4.7.5
+matplotlib==3.9.4
+numpy==2.0.2
